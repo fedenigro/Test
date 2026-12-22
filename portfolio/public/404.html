@@ -2,47 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Page not found — Fede Nigro</title>
-  <meta name="description" content="This page doesn't exist.">
-  <meta property="og:title" content="Page not found — Fede Nigro">
-  <meta property="og:description" content="This page doesn't exist.">
-  <meta property="og:image" content="/img/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found, Fede Nigro</title>
+  <meta name="description" content="This page doesn’t exist.">
+  <link rel="canonical" href="https://fedenigro.com">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fedenigro.com">
+  <meta property="og:title" content="Page not found, Fede Nigro">
+  <meta property="og:description" content="This page doesn’t exist.">
+  <meta property="og:image" content="https://fedenigro.com/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#eff3f1">
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
-  <script>
-    /* Enable scroll animations only if supported and the visitor allows motion;
-       if site.js fails to load, show everything after 2.5s. */
-    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.documentElement.classList.add("js-motion");
-      setTimeout(function () { if (!window.__motion) document.documentElement.classList.remove("js-motion"); }, 2500);
-    }
-  </script>
-  <script src="/js/site.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/css/style.css?v=12">
+  <script src="/js/site.js?v=12" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/"><img src="/img/logo.png" alt="Fede Nigro" width="974" height="179"></a>
-      <nav class="nav"><a href="/">Work</a><a href="/about">About</a></nav>
+      <a class="logo" href="/"><img src="/img/logo.png" alt="Fede Nigro, home" width="974" height="179"></a>
+      <nav class="nav" aria-label="Main"><a href="/">Work</a><a href="/about">About</a><a href="/Federico_Nigro_Res_2025.pdf">Résumé</a></nav>
     </div>
   </header>
 
-    <main class="wrap">
-    <section class="intro">
-      <h1>Sorry, that page doesn’t exist.</h1>
-      <p style="margin-top:24px"><a class="button" href="/">Back to work</a></p>
-    </section>
+  <main id="main" class="wrap">
+    <section class="hero"><h1>That page isn’t here.</h1><p>The link may be old, or mistyped. The work is all on the <a href="/">home page</a>.</p></section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© Fede Nigro</span>
-      <nav><a href="https://www.linkedin.com/in/fedenigro">LinkedIn</a><a href="https://medium.com/@fnigro">Medium</a><a href="mailto:fmnigro@gmail.com">Email</a></nav>
-    </div>
+  <footer class="wrap">
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s talk.</h2>
+      <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a></p>
+      <p class="links"><a href="/Federico_Nigro_Res_2025.pdf">Résumé</a><a href="https://www.linkedin.com/in/fedenigro">LinkedIn</a><a href="https://medium.com/@fnigro">Medium</a></p>
+    </section>
   </footer>
 </body>
 </html>

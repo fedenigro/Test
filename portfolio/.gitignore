@@ -1,2 +1,5 @@
 node_modules/
 .wrangler/
+# Password-protected case studies. This GitHub repo is public: never commit these files.
+# They live in Cloudflare storage; `python3 deploy.py --pull-private` brings them back.
+private/
