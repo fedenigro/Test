@@ -32,7 +32,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .card, .top { display: flex; flex-direction: column; gap: 24px; padding: 22px 20px; border-radius: var(--r); background: var(--c); color: var(--on, var(--ink)); text-decoration: none; overflow: hidden; }
 .card h2, .top h1 { color: inherit; } .card h2 { font-size: 1.75rem; margin: 6px 0 8px; }
 .org { font-weight: 500; font-size: .9375rem; }
-.card img { width: 100%; margin-top: auto; height: 220px; object-fit: contain; object-position: 50% 100%; transition: transform .4s ease; }
+.card img { width: 100%; margin-top: auto; height: auto; max-height: 260px; object-fit: contain; object-position: 50% 100%; transition: transform .4s ease; }
 .card:hover img { transform: translateY(-6px); }
 .soon { margin-top: 20px; color: var(--muted); }
 
@@ -71,13 +71,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (min-width: 800px) {
   :root { --space: 104px; --r: 18px; } .wrap { padding-inline: 32px; } h1 { font-size: 4.25rem; }
   .hero { padding: 72px 0 60px; } .hero p { font-size: 1.375rem; margin-top: 28px; }
-  .work { grid-template-columns: 1fr 1fr; gap: 16px; } .card { padding: 32px; min-height: 540px; } .card h2 { font-size: 2.25rem; } .card img { height: 300px; }
-  .work > li:first-child { grid-column: 1 / -1; } .work > li:first-child .card { flex-direction: row; align-items: center; min-height: 440px; } .work > li:first-child .txt { flex: 0 0 34%; align-self: flex-start; } .work > li:first-child img { flex: 1; min-width: 0; height: 380px; margin: 0; }
+  .work { grid-template-columns: 1fr 1fr; gap: 16px; } .card { padding: 32px; } .card h2 { font-size: 2.25rem; } .card img { max-height: 300px; }
+  .work > li:first-child { grid-column: 1 / -1; } .work > li:first-child .card { flex-direction: row; align-items: center; min-height: 440px; } .work > li:first-child .txt { flex: 0 0 34%; align-self: flex-start; } .work > li:first-child img { flex: 1; min-width: 0; max-height: 380px; margin: 0; }
   .top { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; padding: 48px; min-height: 480px; } .top .lead { font-size: 1.375rem; }
   .gist { grid-template-columns: 1fr 1fr; gap: 24px 48px; padding-top: 48px; } .gist div p { font-size: 1.625rem; } .line { grid-column: 1 / -1; }
   .scene { grid-template-columns: 5fr 11fr; gap: 48px; } .scene h2 { font-size: 2.125rem; } .phones { gap: 20px; } .wordlist { font-size: 2.75rem; } .seg { display: inline-flex; }
   .sec { display: grid; grid-template-columns: 5fr 11fr; gap: 48px; padding-block: 40px 20px; } .next a { padding: 36px; font-size: 2.5rem; }
   .about { grid-template-columns: 5fr 7fr; gap: 56px; padding-top: 24px; align-items: center; } .about img { aspect-ratio: 4 / 5; } .contact { padding: 56px 48px 40px; margin-top: 120px; } .contact h2 { font-size: 4.25rem; }
 }
-@media (min-width: 560px) and (max-width: 799px) { .card img { height: 320px; } .about img { aspect-ratio: 4 / 3; } }
+@media (min-width: 560px) and (max-width: 799px) { .card img { max-height: 320px; } .about img { aspect-ratio: 4 / 3; } }
+@media (min-width: 800px) and (max-width: 1099px) { .work { grid-template-columns: minmax(0, 1fr); } .card img { max-height: 400px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
