@@ -22,7 +22,8 @@ for f in ["index.html"] + [p + ".html" for p in pages]:
     s = s.replace('href="/"', 'href="./"')
     for p in pages:
         s = s.replace(f'href="/{p}"', f'href="{p}.html"')
-    s = re.sub(r'(src|href)="/(?!/)', r'\1="', s)
+    s = re.sub(r'(src|href|poster)="/(?!/)', r'\1="', s)
+    s = re.sub(r'(style\.css|site\.js)\?v=\d+', r'\1', s)
     if f == "index.html":
         s = re.sub(r"(?s)<!doctype html>\s*<html[^>]*>\s*<head>\s*", "", s)
         s = re.sub(r"</head>\s*<body>", "", s)

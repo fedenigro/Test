@@ -2,64 +2,158 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Fede Nigro</title>
-  <meta name="description" content="Federico Nigro, a Product Designer with a knack for creating user-centric experiences that deliver on business goals.">
+  <meta name="description" content="Fede Nigro is a senior product designer. Case studies from Skillshare, Udemy and Redbooth, with interactive pieces you can try.">
+  <link rel="canonical" href="https://fedenigro.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fedenigro.com/">
   <meta property="og:title" content="Fede Nigro">
-  <meta property="og:description" content="Federico Nigro, a Product Designer with a knack for creating user-centric experiences that deliver on business goals.">
-  <meta property="og:image" content="/img/logo.png">
+  <meta property="og:description" content="Fede Nigro is a senior product designer. Case studies from Skillshare, Udemy and Redbooth, with interactive pieces you can try.">
+  <meta property="og:image" content="https://fedenigro.com/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#eff3f1">
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
-  <script>
-    /* Enable scroll animations only if supported and the visitor allows motion;
-       if site.js fails to load, show everything after 2.5s. */
-    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.documentElement.classList.add("js-motion");
-      setTimeout(function () { if (!window.__motion) document.documentElement.classList.remove("js-motion"); }, 2500);
-    }
-  </script>
-  <script src="/js/site.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/css/style.css?v=6">
+  <script src="/js/site.js?v=6" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/"><img src="/img/logo.png" alt="Fede Nigro" width="974" height="179"></a>
-      <nav class="nav"><a href="/" aria-current="page">Work</a><a href="/about">About</a></nav>
+      <a class="logo" href="/"><img src="/img/logo.png" alt="Fede Nigro, home" width="974" height="179"></a>
+      <nav class="nav" aria-label="Main"><a href="/" aria-current="page">Work</a><a href="/about">About</a><a href="/Federico_Nigro_Res_2025.pdf">Résumé</a></nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <section class="intro">
-      <h1>Product Designer with a knack for creating user-centric experiences that deliver on business goals.</h1>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="mark">
+        <div class="blk slab dark"><h1>I design the moments when people decide to stay.</h1></div>
+        <div class="blk photo"><img src="/img/about/portrait.jpg" alt="Fede Nigro, smiling, arms crossed" width="670" height="940"></div>
+        <div class="blk wide">
+          <div>
+            <p class="lead">Hi, I’m Fede. I’m a product designer with a knack for creating user-centric experiences that deliver on business goals.</p>
+          </div>
+          <div class="split">
+            <div><p class="label">Now</p><p class="strong">Senior Product Designer at Thumbtack</p></div>
+            <div><p class="label">Before</p><p class="strong">Skillshare, Redbooth, Udemy</p></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <p class="section-label">Recent work 👇</p>
-    <ul class="work-list">
-      <li><div class="work-item"><span class="work-title">Home page redesign</span><span class="work-meta">Thumbtack • Web <span class="soon">(coming soon)</span></span></div></li>
-      <li><div class="work-item"><span class="work-title">Booking flow optimization</span><span class="work-meta">Thumbtack • Web - Native <span class="soon">(coming soon)</span></span></div></li>
-      <li><a class="work-item" href="/new-page-1"><span class="work-title">Personalization Through Explicit Signal Collection</span><span class="work-meta">Skillshare • Web - iOS - Android</span></a></li>
-      <li><a class="work-item" href="/project-modal"><span class="work-title">Enhancing the Project Browsing XP</span><span class="work-meta">Skillshare • Web</span></a></li>
-      <li><a class="work-item" href="/user-management"><span class="work-title">Enterprise Team Management</span><span class="work-meta">Skillshare for Teams • Web</span></a></li>
-    </ul>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="picker" data-js hidden>
+        <h2 class="h-big" id="pick-title">What are you looking for?</h2>
+        <div>
+          <div class="chips" role="group" aria-labelledby="pick-title">
+            <button class="chip" type="button" aria-pressed="false" data-tag="mobile">Mobile apps</button><button class="chip" type="button" aria-pressed="false" data-tag="saas">SaaS and enterprise</button><button class="chip" type="button" aria-pressed="false" data-tag="growth">Growth</button><button class="chip" type="button" aria-pressed="false" data-tag="community">Community</button><button class="chip" type="button" aria-pressed="false" data-tag="data">Data visualization</button><button class="chip" type="button" aria-pressed="false" data-tag="personal">Personalization</button>
+          </div>
+          <p class="status" role="status">Pick a topic and the closest work moves to the top. It’s the idea behind the first project below.</p>
+        </div>
+      </div>
+      <h2 class="sr" id="work-title">Selected work</h2>
+      <ul class="work">
+      <li data-why='{&quot;growth&quot;: &quot;Growth: an A/B test that lifted free-to-paid by 4%&quot;, &quot;personal&quot;: &quot;Personalization: 28 topics that shape a member’s first home page&quot;, &quot;mobile&quot;: &quot;Mobile: launched on iOS, Android and web together&quot;}' style="view-transition-name:li-signals">
+        <a class="tile t-signals" href="/new-page-1">
+          <div class="txt">
+            <p class="moment">The first session</p>
+            <h3>Personalization through explicit signal collection</h3>
+            <p class="org">Skillshare · Web, iOS, Android</p>
+            <p class="res">A bump of 4% from free to paid, against the control.</p>
+            <p class="why" hidden></p>
+          </div>
+          <div class="media"><img src="/img/home/signals.webp" alt="Skillshare on a laptop, asking a new member to pick the topics that interest them" width="1423" height="822"></div>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li data-why='{&quot;community&quot;: &quot;Community: teachers and students talking about the work itself&quot;}' style="view-transition-name:li-projects">
+        <a class="tile t-projects" href="/project-modal">
+          <div class="txt">
+            <p class="moment">The first comment</p>
+            <h3>Enhancing the project browsing experience</h3>
+            <p class="org">Skillshare · Web</p>
+            <p class="res">Feedback moved from the bottom of the page to beside the artwork.</p>
+            <p class="why" hidden></p>
+          </div>
+          <div class="media"><img src="/img/home/projects.webp" alt="A student poster open in a Skillshare modal, with comments beside it" width="1234" height="690" loading="lazy"></div>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li data-why='{&quot;saas&quot;: &quot;SaaS and enterprise: admin tools for business customers&quot;, &quot;data&quot;: &quot;Data visualization: funnel, skills and engagement insights&quot;, &quot;growth&quot;: &quot;Growth: a guided start for self-serve teams&quot;}' style="view-transition-name:li-teams">
+        <a class="tile t-teams bleed" href="/user-management">
+          <div class="txt">
+            <p class="moment">The first invite</p>
+            <h3>Enterprise team management</h3>
+            <p class="org">Skillshare for Teams · Web</p>
+            <p class="res">An outdated proof of concept, rebuilt to help admins invite, manage and measure.</p>
+            <p class="why" hidden></p>
+          </div>
+          <div class="media"><img src="/img/home/teams.webp" alt="Skillshare for Teams insights page showing an onboarding funnel and skills learned" width="1006" height="824" loading="lazy"></div>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li data-why='{&quot;mobile&quot;: &quot;Mobile: onboarding and sign-up for iOS and Android&quot;, &quot;growth&quot;: &quot;Growth: tackled a 28% bounce after download&quot;}' style="view-transition-name:li-udemy">
+        <a class="tile t-udemy" href="/udemy">
+          <div class="txt">
+            <p class="moment">The first launch</p>
+            <h3>Augmenting account creation</h3>
+            <p class="org">Udemy · iOS, Android</p>
+            <p class="res">28% of people bounced after downloading. I went to find out why.</p>
+            <p class="why" hidden></p>
+          </div>
+          <div class="media"><img src="/img/home/udemy.webp" alt="Three Udemy app screens: browsing courses, onboarding and logging in" width="1400" height="972" loading="lazy"></div>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li data-why='{&quot;saas&quot;: &quot;SaaS: a task management product moving to freemium&quot;, &quot;growth&quot;: &quot;Growth: pricing and plans rebuilt around a free tier&quot;}' style="view-transition-name:li-redbooth">
+        <a class="tile t-redbooth bleed" href="/redbooth-freemium-1">
+          <div class="txt">
+            <p class="moment">The way out</p>
+            <h3>Creating a downgrade experience</h3>
+            <p class="org">Redbooth · Web</p>
+            <p class="res">People leaving a paid plan are still your users. Design for them.</p>
+            <p class="why" hidden></p>
+          </div>
+          <div class="media"><img src="/img/home/redbooth.webp" alt="Redbooth’s downgrade page, showing which users and workspaces to remove to fit the free plan" width="1024" height="862" loading="lazy"></div>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      </ul>
+      <div class="now mark">
+        <div class="blk"><h3>At Thumbtack</h3><p>Case studies coming soon.</p></div>
+        <div class="blk"><div class="split" style="padding-top:0">
+          <div><h4>Home page redesign</h4><p>Web</p></div>
+          <div><h4>Booking flow optimization</h4><p>Web and native apps</p></div>
+        </div></div>
+      </div>
+    </section>
 
-    <p class="section-label">Older, noteworthy work 👇</p>
-    <ul class="work-list">
-      <li><a class="work-item" href="/udemy"><span class="work-title">Augmenting Account Creation</span><span class="work-meta">Udemy • iOS - Android</span></a></li>
-      <li><a class="work-item" href="/redbooth-freemium-1"><span class="work-title">Creating a Downgrade Experience</span><span class="work-meta">Redbooth • Web</span></a></li>
-    </ul>
-
-    <p class="section-label">Project Experience 👇</p>
-    <p class="tags">Data visualization • Internationalization • Growth experiments, a/b testing • Search, discovery, and personalization • Responsive web design • Video player design (Web, iOS &amp; Android) • UI rebrand • Material UI components • Design systems • SaaS</p>
+    <section class="section" aria-labelledby="also">
+      <h2 id="also">Also in the toolbox</h2>
+      <ul class="rows">
+        <li><h3>Learning what works</h3><p>Growth experiments and A/B testing, search, discovery and personalization, data visualization.</p></li>
+        <li><h3>Building for many</h3><p>Design systems, Material UI components, a UI rebrand, internationalization.</p></li>
+        <li><h3>Across screens</h3><p>Responsive web, SaaS, and video players for web, iOS and Android.</p></li>
+      </ul>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© Fede Nigro</span>
-      <nav><a href="https://www.linkedin.com/in/fedenigro">LinkedIn</a><a href="https://medium.com/@fnigro">Medium</a><a href="mailto:fmnigro@gmail.com">Email</a></nav>
-    </div>
+  <footer class="wrap">
+    <section class="contact mark" aria-labelledby="contact-title">
+      <div class="blk slab dark">
+        <h2 id="contact-title">Let’s talk.</h2>
+        <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a><button class="btn copy" type="button" data-js hidden>Copy email</button></p>
+      </div>
+      <div class="blk"><a class="big" href="/Federico_Nigro_Res_2025.pdf">Résumé <span aria-hidden="true">→</span></a></div>
+      <div class="blk"><div class="split"><a class="big" href="https://www.linkedin.com/in/fedenigro">LinkedIn <span aria-hidden="true">→</span></a><a class="big" href="https://medium.com/@fnigro">Medium <span aria-hidden="true">→</span></a></div></div>
+    </section>
+    <p class="site-footer">© Fede Nigro</p>
   </footer>
 </body>
 </html>

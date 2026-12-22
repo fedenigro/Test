@@ -2,92 +2,106 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Explicit Signal Collection — Fede Nigro</title>
-  <meta name="description" content="Improving engagement through personalization at Skillshare — a case study by Fede Nigro.">
-  <meta property="og:title" content="Explicit Signal Collection — Fede Nigro">
-  <meta property="og:description" content="Improving engagement through personalization at Skillshare — a case study by Fede Nigro.">
-  <meta property="og:image" content="/img/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Explicit signal collection, Fede Nigro</title>
+  <meta name="description" content="New free-trial members landed on a home page that ignored what they came for. So we asked them, then used the answer.">
+  <link rel="canonical" href="https://fedenigro.com/new-page-1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fedenigro.com/new-page-1">
+  <meta property="og:title" content="Explicit signal collection, Fede Nigro">
+  <meta property="og:description" content="New free-trial members landed on a home page that ignored what they came for. So we asked them, then used the answer.">
+  <meta property="og:image" content="https://fedenigro.com/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#eff3f1">
   <link rel="icon" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
-  <script>
-    /* Enable scroll animations only if supported and the visitor allows motion;
-       if site.js fails to load, show everything after 2.5s. */
-    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.documentElement.classList.add("js-motion");
-      setTimeout(function () { if (!window.__motion) document.documentElement.classList.remove("js-motion"); }, 2500);
-    }
-  </script>
-  <script src="/js/site.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/css/style.css?v=6">
+  <script src="/js/site.js?v=6" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/"><img src="/img/logo.png" alt="Fede Nigro" width="974" height="179"></a>
-      <nav class="nav"><a href="/">Work</a><a href="/about">About</a></nav>
+      <a class="logo" href="/"><img src="/img/logo.png" alt="Fede Nigro, home" width="974" height="179"></a>
+      <nav class="nav" aria-label="Main"><a href="/">Work</a><a href="/about">About</a><a href="/Federico_Nigro_Res_2025.pdf">Résumé</a></nav>
     </div>
   </header>
 
-    <main class="wrap">
+  <main id="main" class="wrap">
     <article class="case">
-      <header class="case-head">
-        <h1>Explicit Signal Collection</h1>
-        <p>Improving engagement through personalization</p>
-      </header>
-      <figure class="hero"><img src="/img/new-page-1/02-macbook.png" alt="Skillshare category selection shown on a laptop" width="1423" height="822"></figure>
-
-      <div class="meta-grid">
-        <div><h4>Team</h4><ul><li>Product Designer 👈</li><li>Product Manager</li><li>4 Engineers (including iOS + Android)</li></ul></div>
+    <header class="case-top mark t-signals">
+      <div class="blk slab"><div><h1>Explicit signal collection</h1><p>New free-trial members landed on a home page that ignored what they came for. So we asked them, then used the answer.</p></div><img src="/img/home/signals.webp" alt="Skillshare on a laptop, asking a new member to pick the topics that interest them" width="1423" height="822"></div>
+      <div class="blk"><dl class="facts"><div><dt>Company</dt><dd>Skillshare</dd></div><div><dt>Platforms</dt><dd>Web, iOS, Android</dd></div><div><dt>Role</dt><dd>Product designer</dd></div><div><dt>Team</dt><dd>Product manager, 4 engineers</dd></div></dl></div>
+      <div class="blk glance"><p class="lead">The first session. What you see before you’ve told us anything decides whether you come back.</p><div class="split"><div><h2>Problem</h2><p>Members who didn’t watch more than 3 lessons in their first 3 days were less likely to become paying members.</p></div><div><h2>Result</h2><p>A bump of 4% from free to paid against the control, in step with more minutes watched in the first three days.</p></div></div></div>
+    </header>
+    <section class="try" aria-label="Try it" data-js hidden>
+      <div class="blk">
+        <div class="try-head"><h2>Try it: tell us what you like</h2><p>A small working version of the design, using the brand photography we made for it. Pick a topic or two and see what gets recommended.</p></div>
+        <div class="app dark" data-demo="topics">
+          <div class="sheet"><h3>Hey there, let’s get your creative journey on the right path.</h3><p>Select topics that interest you and we’ll make recommendations for where to begin.</p>
+            <div class="topics"><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/culinary.webp" alt="" width="360" height="222"><span>Culinary</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/procreate.webp" alt="" width="360" height="222"><span>Procreate</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/drawing.webp" alt="" width="360" height="222"><span>Drawing</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/painting.webp" alt="" width="360" height="222"><span>Painting</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/crafts.webp" alt="" width="360" height="222"><span>Crafts</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/photography.webp" alt="" width="360" height="222"><span>Photography</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/illustration.webp" alt="" width="360" height="222"><span>Illustration</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/fineart.webp" alt="" width="360" height="222"><span>Fine Art</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/productivity.webp" alt="" width="360" height="222"><span>Productivity</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/uiux.webp" alt="" width="360" height="222"><span>UI/UX Design</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/writing.webp" alt="" width="360" height="222"><span>Creative Writing</span></button><button class="topic" type="button" aria-pressed="false"><img src="/img/topics/freelance.webp" alt="" width="360" height="222"><span>Freelance</span></button></div>
+            <button class="sk" type="button" disabled>Let’s Do This!</button></div>
+          <div class="feed" hidden><h3 tabindex="-1">Your home page</h3><h4>Recommended for you</h4><div class="feed-row"></div><div class="more"><h4>Popular on Skillshare</h4><div class="feed-row"></div></div><button class="btn" type="button">Pick again</button></div>
+        </div>
       </div>
-
-      <div class="narrow">
-        <h2>Problem</h2>
+    </section>
+    <section class="sec">
+      <h2>Problem</h2>
+      <div class="body">
         <p>Free-trialers that join Skillshare organically, land on a non-personalized member home. This cold-start experience serves recommendations that rely on class quality and popularity; however, they don’t always match members’ interests resulting in low engagement.</p>
         <p>Based on data analysis, members that do not watch &gt;3 lessons of a class within their first 3 days, are less likely to convert to premium after their free trial.</p>
+        <figure><a href="/img/new-page-1/03-problem.webp" data-zoom><img src="/img/new-page-1/03-problem.webp" alt="The old Skillshare home page, with the same hero and workshops for every member" width="884" height="626" loading="lazy"></a></figure>
       </div>
-      <figure><img src="/img/new-page-1/03-problem.png" alt="Non-personalized member home" loading="lazy"></figure>
-
-      <div class="narrow">
-        <h2>Approach</h2>
+    </section>
+    <section class="sec">
+      <h2>Approach</h2>
+      <div class="body">
         <p>This project was led by the discovery pod, acting as a subsidiary for the growth pod. So from the get-go we treated this project as a test that could be iterated on. The team agreed on the following areas of focus to measure success.</p>
         <h3>Help students find their first class on their first session</h3>
         <p>KPI - # of students that watch 3 lessons in their first 3 days.</p>
         <h3>Improve free-to-paid conversion</h3>
         <p>KPI - # of students that convert to premium</p>
-
-        <h2>Build on what is working</h2>
       </div>
-      <figure><img src="/img/new-page-1/04-implicit-onboarding.png" alt="Implicit onboarding from influencer channels" loading="lazy"></figure>
-      <div class="narrow">
+    </section>
+    <section class="sec">
+      <h2>Build on what is working</h2>
+      <div class="body">
+        <figure><a href="/img/new-page-1/04-implicit-onboarding.webp" data-zoom><img src="/img/new-page-1/04-implicit-onboarding.webp" alt="Welcome to Skillshare Premium screen recommending three classes" width="1312" height="936" loading="lazy"></a></figure>
         <p>We had previously tested a mild form of personalization that takes place by collecting implicit signals from users that convert through influencer channels.</p>
         <p>While this does not fuel the recommendations algorithm in its entirety, it does help us surface 3 relevant classes based on the channel tags.</p>
         <p>This method proved successful in matching students with a class within their first three days and helped improve the free-to-paid funnel. We want to expand on this test so it also covers all non-influencer traffic.</p>
-
-        <h2>Collecting the right signals</h2>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Collecting the right signals</h2>
+      <div class="body">
         <p>Using the existing taxonomy served well for explorations; however, our skill taxonomy has not evolved in a few years and no longer represents the most relevant terms in the industry.</p>
         <p>We workshopped with cross-functional partners (personalization, growth and content teams) to work on defining which tags should be included and which ones shouldn’t.</p>
         <p>The result is a blend of 28 popular search terms, skill categories and implicit signals that best represent our catalog and student preferences.</p>
         <p>For example, illustration is broad enough and might yield relevant results but Procreate is a “hot” term that could help us get students to what they are looking for way faster.</p>
+        <figure><a href="/img/new-page-1/05-frame-11.webp" data-zoom><img src="/img/new-page-1/05-frame-11.webp" alt="Two lists: 16 original parent categories and 28 blended topics, with added topics underlined" width="777" height="792" loading="lazy"></a></figure>
       </div>
-      <figure><a href="/img/new-page-1/05-frame-11.png"><img src="/img/new-page-1/05-frame-11.png" alt="Selected skill tags" loading="lazy"></a></figure>
-
-      <div class="narrow">
-        <h2>Help users without getting in their way</h2>
+    </section>
+    <section class="sec">
+      <h2>Help users without getting in their way</h2>
+      <div class="body">
         <p>We focused on building on the existing collection of implicit signals from influencer channels. The goal is that no matter where the user is coming from, we’ll have a way to surface personalized content.</p>
+        <figure><a href="/img/new-page-1/06-image-145.webp" data-zoom><img src="/img/new-page-1/06-image-145.webp" alt="Flow map from ad, logged-out home and search to signal collection and a personalized home" width="1234" height="834" loading="lazy"></a></figure>
       </div>
-      <figure><img src="/img/new-page-1/06-image-145.png" alt="Signal collection across entry points" loading="lazy"></figure>
-
-      <div class="narrow">
-        <h2>Discovering the most efficient way to present categories.</h2>
+    </section>
+    <section class="sec">
+      <h2>Discovering the most efficient way to present categories.</h2>
+      <div class="body">
         <p>Through multiple iteration user testing we uncovered which patterns worked and which didn’t. Ultimately, using a modal and being able to see the next step was the clear winner.</p>
+        <figure class="cut"><a href="/img/new-page-1/07-group-495.webp" data-zoom><img src="/img/new-page-1/07-group-495.webp" alt="Three explored layouts for choosing skills, from a full page of tags to a modal" width="1024" height="680" loading="lazy"></a></figure>
       </div>
-      <figure><img src="/img/new-page-1/07-group-495.png" alt="Explored patterns for presenting categories" loading="lazy"></figure>
-
-      <div class="narrow">
-        <h2>Designing for flexibility</h2>
+    </section>
+    <section class="sec">
+      <h2>Designing for flexibility</h2>
+      <div class="body">
         <p>We tried a number of options for how to present skill categories to users, ultimately we decided on a modal for a number of reasons.</p>
         <h3>Flexibility of Placement</h3>
         <p>The first test was to place category selection after checkout but in the future, we wanted to test alternate placements.</p>
@@ -95,42 +109,52 @@
         <p>Knowing that they are one step away from a personalized experience encourages users to complete the task at hand. It also gives us room to add personalization cues through the page loading in the background.</p>
         <h3>Multi-step onboarding</h3>
         <p>We have plans for evolving this experience and as such, we built it in a way that could grow as needed.</p>
-
-        <h2>Delight with Microinteractions</h2>
       </div>
-      <figure><img src="/img/new-page-1/08-vyv93sz6t6.gif" alt="Animated category selection microinteractions" loading="lazy"><figcaption>Interactions created with Figma</figcaption></figure>
-
-      <div class="narrow">
-        <h2>Brand forward</h2>
+    </section>
+    <section class="sec">
+      <h2>Delight with Microinteractions</h2>
+      <div class="body">
+        <figure><video src="/img/new-page-1/signals-motion.mp4" poster="/img/new-page-1/signals-motion.webp" width="1276" height="902" muted loop playsinline controls preload="none" aria-label="Selecting topics in the Skillshare modal"></video><figcaption>Interactions created with Figma</figcaption></figure>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Brand forward</h2>
+      <div class="body">
         <p>I collaborated with the brand team to bring category skills to life. We created assets that would be specific enough to help users with their selection but flexible enough to reuse in marketing campaigns.</p>
+        <figure><a href="/img/new-page-1/09-image-80.webp" data-zoom><img src="/img/new-page-1/09-image-80.webp" alt="Grid of colorful still-life photos made for the topic tiles" width="932" height="592" loading="lazy"></a></figure>
       </div>
-      <figure><img src="/img/new-page-1/09-image-80.png" alt="Category illustration assets" loading="lazy"></figure>
-
-      <div class="narrow">
-        <h2>Web + apps</h2>
+    </section>
+    <section class="sec">
+      <h2>Web + apps</h2>
+      <div class="body">
         <p>This is the first time at Skillshare where all three platforms got prioritized on a feature launch. This added technical complexity to the project and there were a lot of learning moments. It took a lot of coordination and planning but we were able to ship and test all three platforms and measure results independently.</p>
+        <figure class="cut"><a href="/img/new-page-1/10-image-82.webp" data-zoom><img src="/img/new-page-1/10-image-82.webp" alt="Topic selection on a phone and a tablet" width="744" height="934" loading="lazy"></a></figure>
       </div>
-      <figure><img src="/img/new-page-1/10-image-82.png" alt="Category selection on web, iOS and Android" loading="lazy"></figure>
-
-      <div class="narrow">
-        <h2>Testing and results</h2>
+    </section>
+    <section class="sec">
+      <h2>Testing and results</h2>
+      <div class="body">
         <p>We rolled this feature out incrementally to ensure no harm was being done, in other words, we did not want to see users bouncing at the expense of signal collection. A/B testing helped us measure the results of this design before rolling it out to 100% of users.</p>
         <p>Ultimately, we saw a bump of 4% from free to paid vs the control. This increase was directly correlated with the increase in minutes watched during the first three days.</p>
+        <div class="embed">
+<iframe allowfullscreen="" loading="lazy" src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FtJpcF12ITjTYIII8USuK30%2FOnboarding-2021%3Fpage-id%3D1%253A53%26node-id%3D193%253A1986%26viewport%3D964%252C2531%252C0.16%26scaling%3Dscale-down%26starting-point-node-id%3D193%253A1986%26hotspot-hints%3D0" title="Onboarding 2021 Figma prototype"></iframe>
+</div><p><a href="https://www.figma.com/proto/tJpcF12ITjTYIII8USuK30/Onboarding-2021?page-id=1%3A53&amp;node-id=193%3A1986&amp;viewport=964%2C2531%2C0.16&amp;scaling=scale-down&amp;starting-point-node-id=193%3A1986&amp;hotspot-hints=0">Open the prototype in Figma</a></p>
       </div>
-      <div class="embed">
-        <iframe title="Onboarding 2021 Figma prototype" loading="lazy" allowfullscreen
-          src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FtJpcF12ITjTYIII8USuK30%2FOnboarding-2021%3Fpage-id%3D1%253A53%26node-id%3D193%253A1986%26viewport%3D964%252C2531%252C0.16%26scaling%3Dscale-down%26starting-point-node-id%3D193%253A1986%26hotspot-hints%3D0"></iframe>
-      </div>
-
-      <nav class="next-case"><a href="/">← All work</a><a href="/project-modal">Next: Project Browsing Experience →</a></nav>
+    </section>
     </article>
+    <nav class="next" aria-label="Next case study"><a class="tile t-projects" href="/project-modal"><div class="txt"><p class="label">Next: the first comment</p><h2>Enhancing the project browsing experience</h2><p class="org">Skillshare · Web</p></div><div class="media"><img src="/img/home/projects.webp" alt="" width="1234" height="690" loading="lazy"></div></a></nav>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>© Fede Nigro</span>
-      <nav><a href="https://www.linkedin.com/in/fedenigro">LinkedIn</a><a href="https://medium.com/@fnigro">Medium</a><a href="mailto:fmnigro@gmail.com">Email</a></nav>
-    </div>
+  <footer class="wrap">
+    <section class="contact mark" aria-labelledby="contact-title">
+      <div class="blk slab dark">
+        <h2 id="contact-title">Let’s talk.</h2>
+        <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a><button class="btn copy" type="button" data-js hidden>Copy email</button></p>
+      </div>
+      <div class="blk"><a class="big" href="/Federico_Nigro_Res_2025.pdf">Résumé <span aria-hidden="true">→</span></a></div>
+      <div class="blk"><div class="split"><a class="big" href="https://www.linkedin.com/in/fedenigro">LinkedIn <span aria-hidden="true">→</span></a><a class="big" href="https://medium.com/@fnigro">Medium <span aria-hidden="true">→</span></a></div></div>
+    </section>
+    <p class="site-footer">© Fede Nigro</p>
   </footer>
 </body>
 </html>

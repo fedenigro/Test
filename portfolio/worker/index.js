@@ -3,7 +3,7 @@
 const TYPES = {
   html: "text/html; charset=utf-8", css: "text/css; charset=utf-8", js: "text/javascript; charset=utf-8",
   png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp",
-  svg: "image/svg+xml", ico: "image/x-icon", pdf: "application/pdf", txt: "text/plain; charset=utf-8",
+  svg: "image/svg+xml", ico: "image/x-icon", pdf: "application/pdf", mp4: "video/mp4", txt: "text/plain; charset=utf-8",
 };
 
 export default {
@@ -36,9 +36,22 @@ export default {
       body = await env.ASSETS.get(key, "arrayBuffer");
     }
     const ext = key.split(".").pop().toLowerCase();
+    // Safari only plays video from servers that answer byte ranges.
+    const total = body.byteLength;
+    const range = status === 200 && /^bytes=(\d*)-(\d*)$/.exec(request.headers.get("range") || "");
+    const extra = { "accept-ranges": "bytes" };
+    if (range && (range[1] || range[2])) {
+      const start = range[1] ? Number(range[1]) : Math.max(0, total - Number(range[2]));
+      const end = range[1] && range[2] ? Math.min(Number(range[2]), total - 1) : total - 1;
+      if (start > end) return new Response(null, { status: 416, headers: { "content-range": `bytes */${total}` } });
+      body = body.slice(start, end + 1);
+      status = 206;
+      extra["content-range"] = `bytes ${start}-${end}/${total}`;
+    }
     return new Response(request.method === "HEAD" ? null : body, {
       status,
       headers: {
+        ...extra,
         "content-type": TYPES[ext] || "application/octet-stream",
         "cache-control": env.PREVIEW ? "no-store"
           : ext === "html" ? "public, max-age=300" : "public, max-age=86400",
