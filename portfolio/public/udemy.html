@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="/css/style.css?v=7">
-  <script src="/js/site.js?v=7" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=8">
+  <script src="/js/site.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,36 +32,29 @@
 
   <main id="main" class="wrap">
     <article class="case t-udemy">
-    <header class="case-top mark">
-      <div class="blk slab"><div><h1>Augmenting account creation</h1><p>People were leaving before they knew what Udemy was. I redesigned their first minute in the app.</p></div><img src="/img/home/udemy.webp" alt="Three Udemy app screens: browsing courses, onboarding and logging in" width="1400" height="972"></div>
-      <div class="blk"><dl class="facts"><div><dt>Company</dt><dd>Udemy</dd></div><div><dt>Platforms</dt><dd>iOS, Android</dd></div><div><dt>When</dt><dd>2016</dd></div><div><dt>Role</dt><dd>Research, testing and design</dd></div><div><dt>Team</dt><dd>Project manager, iOS and Android developers</dd></div></dl></div>
-      <div class="blk glance"><div class="split"><div><h2>Problem</h2><p>28% of people bounced after downloading the app, and web users kept creating second accounts by mistake.</p></div><div><h2>What changed</h2><p>Onboarding that explains Udemy first, courses you can browse without an account, and separate paths to log in and sign up.</p></div></div></div>
+    <header class="top">
+      <div class="txt"><p class="org">Udemy</p><h1>Augmenting account creation</h1><p class="lead">People were leaving before they knew what Udemy was. I redesigned their first minute in the app.</p></div>
+      <img src="/img/home/udemy.webp" alt="Three Udemy app screens: browsing courses, onboarding and logging in" width="1400" height="972">
     </header>
-    <section class="try" aria-label="Try it" data-js hidden>
-      <div class="blk">
-        <div class="try-head"><h2>Try it: your first minute in the app</h2><p>These are the final screens, wired together. Tap the highlighted areas to move through them.</p></div>
-        <div class="proto">
-          <div class="phone"><img src="/img/udemy/05-image-asset.webp" alt="Onboarding screen: Take Video Courses" width="600" height="1243"></div>
-          <div class="say"><div role="status"><h3>Say what the app is, first</h3><p></p></div><p class="btns"><button class="btn back" type="button">Back</button><button class="btn restart" type="button">Start over</button></p></div>
-          <div hidden><img data-screen="a" src="/img/udemy/05-image-asset.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="b" src="/img/udemy/06-iphone6_ob_2.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="c" src="/img/udemy/07-iphone6_ob_1.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="d" src="/img/udemy/17-udemy-sup-4.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="e" src="/img/udemy/18-udemy-sup-5.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="f" src="/img/udemy/19-udemy-sup-6.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="g" src="/img/udemy/20-udemy-sup-7.webp" alt="" loading="lazy" width="600" height="1254"><img data-screen="h" src="/img/udemy/21-udemy-sup-8.webp" alt="" loading="lazy" width="600" height="1254"></div>
-          <script type="application/json">{"a": {"alt": "Onboarding screen: Take Video Courses", "h": "Say what the app is, first", "p": "New users couldn’t tell what Udemy was from the splash screen. Three light, abstract cards now explain it. In testing, real UI screenshots confused people more than they helped.", "hot": [["Next card", "b", 10, 24, 80, 52], ["Browse courses", "d", 6.5, 81, 43, 6], ["Sign in", "e", 50, 81, 43, 6]]}, "b": {"alt": "Onboarding screen: Learn from the Best", "h": "One idea per card", "p": "Each card makes a single promise. The way in is always visible, so nobody has to finish the tour.", "hot": [["Next card", "c", 10, 24, 80, 52], ["Browse courses", "d", 6.5, 81, 43, 6], ["Sign in", "e", 50, 81, 43, 6]]}, "c": {"alt": "Onboarding screen: Go at Your Own Pace", "h": "Two doors, clearly labeled", "p": "Browse, or sign in. When signup was the only option, people in testing dropped out.", "hot": [["Browse courses", "d", 6.5, 81, 43, 6], ["Sign in", "e", 50, 81, 43, 6]]}, "d": {"alt": "Featured courses with a Sign in bar at the bottom", "h": "Look around without an account", "p": "Most people wanted to browse before committing. Signing in stays one tap away.", "hot": [["Sign in", "e", 6, 75.6, 88, 5.6]]}, "e": {"alt": "Log in with Email, Facebook or Google, or create an account", "h": "Logging in is not signing up", "p": "The two flows used to look alike, so people made second accounts by mistake. Now each has its own screen and its own words.", "hot": [["Log in with email", "f", 12, 29.5, 74, 7], ["Create an account", "g", 20, 67.8, 62, 6]]}, "f": {"alt": "Login form with the message: The email entered is not valid", "h": "Errors that tell you what happened", "p": "Before, it was hard to know when you had made a mistake. Now the message is plain and sits where you’ll see it.", "hot": [["Fix it and go", "h", 72, 80, 22, 6.5]]}, "g": {"alt": "Create an account form with name, email and password", "h": "A way back, always", "p": "If you already have an account, the way to log in is right there on the form.", "hot": [["Create account", "h", 13, 51.3, 74, 6.5], ["Log in instead", "e", 55, 46.4, 32, 4.4]]}, "h": {"alt": "Log in successful, with a prompt to turn on notifications", "h": "You’re in", "p": "The app confirms it worked, then says why notifications help before asking for them.", "hot": [["Turn on", "d", 13, 72.6, 74, 6.2], ["Not now", "d", 13, 79.4, 74, 6.2]]}}</script>
-        </div>
-      </div>
+    <div class="gist">
+      <div><h2>Problem</h2><p>28% of people bounced after downloading the app.</p></div>
+      <div><h2>What changed</h2><p>Onboarding that explains Udemy first, and courses you can browse without an account.</p></div>
+      <p class="line">Research, testing and design, 2016. iOS and Android.</p>
+    </div>
+    <section class="scene">
+      <div class="say"><h2>Explain before you ask</h2><p>I tested three versions with people who had never heard of Udemy. Simple cards beat real screenshots.</p></div>
+      <div class="show"><div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/06-iphone6_ob_2.webp" data-zoom><img src="/img/udemy/06-iphone6_ob_2.webp" alt="Final onboarding: Learn from the Best" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/07-iphone6_ob_1.webp" data-zoom><img src="/img/udemy/07-iphone6_ob_1.webp" alt="Final onboarding: Go at Your Own Pace" width="600" height="1243" loading="lazy"></a></figure></div></div>
     </section>
     <section class="scene">
-      <div class="say"><h2>Explain before you ask</h2><p>I sketched at least 15 versions and tested 3 with 6 people who had never heard of Udemy. Simple, abstract cards worked better than real screenshots.</p></div>
-      <div class="show"><div class="compare" role="group" aria-label="Onboarding"><div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div><div class="stage"><div class="off"><div class="phones"><figure><a href="/img/udemy/10-udemy-su-wf-1.webp" data-zoom><img src="/img/udemy/10-udemy-su-wf-1.webp" alt="Wireframe: Sharpen your skills" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/11-udemy-su-wf-2.webp" data-zoom><img src="/img/udemy/11-udemy-su-wf-2.webp" alt="Wireframe: Learn from experts" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/12-udemy-su-wf-3.webp" data-zoom><img src="/img/udemy/12-udemy-su-wf-3.webp" alt="Wireframe: Anytime, anywhere" width="600" height="1221" loading="lazy"></a></figure></div></div><div><div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/06-iphone6_ob_2.webp" data-zoom><img src="/img/udemy/06-iphone6_ob_2.webp" alt="Final onboarding: Learn from the Best" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/07-iphone6_ob_1.webp" data-zoom><img src="/img/udemy/07-iphone6_ob_1.webp" alt="Final onboarding: Go at Your Own Pace" width="600" height="1243" loading="lazy"></a></figure></div></div></div></div></div>
+      <div class="say"><h2>Separate the two doors</h2><p>Logging in and signing up looked the same, so people made second accounts by mistake. Now each has its own path.</p></div>
+      <div class="show"><div class="phones"><figure><a href="/img/udemy/17-udemy-sup-4.webp" data-zoom><img src="/img/udemy/17-udemy-sup-4.webp" alt="iOS: featured courses with a sign-in bar" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/18-udemy-sup-5.webp" data-zoom><img src="/img/udemy/18-udemy-sup-5.webp" alt="iOS: log in options" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/20-udemy-sup-7.webp" data-zoom><img src="/img/udemy/20-udemy-sup-7.webp" alt="iOS: create an account form" width="600" height="1254" loading="lazy"></a></figure></div></div>
     </section>
     <section class="scene">
-      <div class="say"><h2>Separate the two doors</h2><p>Logging in and signing up looked nearly identical, so returning users made second accounts by mistake. I split the paths and rewrote the buttons.</p></div>
-      <div class="show"><figure><a href="/img/udemy/08-image-asset.webp" data-zoom><img src="/img/udemy/08-image-asset.webp" alt="Old login and sign-up flows drawn one above the other, nearly identical" width="1230" height="638" loading="lazy"></a><figcaption>Before: the two flows, one above the other</figcaption></figure></div>
-    </section>
-    <section class="scene">
-      <div class="say"><h2>Let go of the pretty one</h2><p>My first design was calmer and on trend, but it didn’t fit the product. The second went back to Udemy’s green, and it felt like Udemy.</p></div>
+      <div class="say"><h2>Let go of the first design</h2><p>It was on trend, but it didn’t fit the product. The second went back to Udemy’s green.</p></div>
       <div class="show"><div class="compare" role="group" aria-label="Visual design"><div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div><div class="stage"><div class="off"><div class="phones"><figure><a href="/img/udemy/13-udemy-sup-1.webp" data-zoom><img src="/img/udemy/13-udemy-sup-1.webp" alt="Early visual design: dark green onboarding" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/14-udemy-sup-2.webp" data-zoom><img src="/img/udemy/14-udemy-sup-2.webp" alt="Early visual design: continue with email, Facebook or Google" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/15-udemy-sup-3.webp" data-zoom><img src="/img/udemy/15-udemy-sup-3.webp" alt="Early visual design: create an account form" width="600" height="1254" loading="lazy"></a></figure></div></div><div><div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/18-udemy-sup-5.webp" data-zoom><img src="/img/udemy/18-udemy-sup-5.webp" alt="iOS: log in options" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/20-udemy-sup-7.webp" data-zoom><img src="/img/udemy/20-udemy-sup-7.webp" alt="iOS: create an account form" width="600" height="1254" loading="lazy"></a></figure></div></div></div></div></div>
     </section>
     <details class="full">
-      <summary><span>Read the full process</span><small>3 minute read, with every sketch and screen</small></summary>
+      <summary>Read the full process</summary>
       <section class="sec">
         <h3 class="h">The brief</h3>
         <div class="body">
@@ -129,19 +122,15 @@
       </section>
     </details>
     </article>
-    <nav class="next" aria-label="Next case study"><a class="tile t-redbooth" href="/redbooth-freemium-1"><div class="txt"><p class="label">Next: the way out</p><h2>Creating a downgrade experience</h2><p class="org">Redbooth · Web</p></div><div class="media"><img src="/img/home/redbooth.webp" alt="" width="1024" height="862" loading="lazy"></div></a></nav>
+    <nav class="next" aria-label="Next case study"><a class="t-redbooth" href="/redbooth-freemium-1"><span>Next</span>Creating a downgrade experience</a></nav>
   </main>
 
   <footer class="wrap">
-    <section class="contact mark" aria-labelledby="contact-title">
-      <div class="blk slab dark">
-        <h2 id="contact-title">Let’s talk.</h2>
-        <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a><button class="btn copy" type="button" data-js hidden>Copy email</button></p>
-      </div>
-      <div class="blk"><a class="big" href="/Federico_Nigro_Res_2025.pdf">Résumé <span aria-hidden="true">→</span></a></div>
-      <div class="blk"><div class="split"><a class="big" href="https://www.linkedin.com/in/fedenigro">LinkedIn <span aria-hidden="true">→</span></a><a class="big" href="https://medium.com/@fnigro">Medium <span aria-hidden="true">→</span></a></div></div>
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s talk.</h2>
+      <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a></p>
+      <p class="links"><a href="/Federico_Nigro_Res_2025.pdf">Résumé</a><a href="https://www.linkedin.com/in/fedenigro">LinkedIn</a><a href="https://medium.com/@fnigro">Medium</a></p>
     </section>
-    <p class="site-footer">© Fede Nigro</p>
   </footer>
 </body>
 </html>

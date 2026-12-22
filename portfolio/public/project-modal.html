@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="/css/style.css?v=7">
-  <script src="/js/site.js?v=7" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=8">
+  <script src="/js/site.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,34 +32,25 @@
 
   <main id="main" class="wrap">
     <article class="case t-projects">
-    <header class="case-top mark">
-      <div class="blk slab"><div><h1>Project browsing</h1><p>Students learn by making things and hearing back. I put the feedback next to the work.</p></div><img src="/img/home/projects.webp" alt="A student poster open in a Skillshare modal, with comments beside it" width="1234" height="690"></div>
-      <div class="blk"><dl class="facts"><div><dt>Company</dt><dd>Skillshare</dd></div><div><dt>Platform</dt><dd>Web</dd></div><div><dt>When</dt><dd>First half of 2019</dd></div><div><dt>Role</dt><dd>Led the redesign</dd></div></dl></div>
-      <div class="blk glance"><div class="split"><div><h2>Problem</h2><p>Every project was a slow page load, and the comments sat at the bottom, where few people reached them.</p></div><div><h2>What shipped</h2><p>A modal that opens and closes from the gallery, with comments beside the artwork. It was Skillshare’s first project built fully on React.</p></div></div></div>
+    <header class="top">
+      <div class="txt"><p class="org">Skillshare</p><h1>Project browsing</h1><p class="lead">Students learn by making things and hearing back. I put the feedback next to the work.</p></div>
+      <img src="/img/home/projects.webp" alt="A student poster open in a Skillshare modal, with comments beside it" width="1234" height="690">
     </header>
-    <section class="try" aria-label="Try it" data-js hidden>
-      <div class="blk">
-        <div class="try-head"><h2>Try it: find the feedback</h2><p>You’re a teacher with a stack of projects to review. How long does it take to reach the comments?</p></div>
-        <div class="hunt">
-          <div><h3>Before: scroll this page</h3><div class="pane scroll" tabindex="0" role="region" aria-label="Old project page, scrollable"><img src="/img/project-modal/03-viewing---desktop-copy.webp" alt="Old project page showing the artwork and description" width="1280" height="965" loading="lazy"><img src="/img/project-modal/04-viewing---desktop-comments.webp" alt="The comments, at the very bottom of the old page" width="1280" height="965" loading="lazy"></div><p class="read" role="status">Keep going until you see a comment.</p></div>
-          <div><h3>After: already there</h3><div class="pane fit"><img src="/img/project-modal/06-image-7.webp" alt="New design with a teacher’s comment beside the student’s illustration" width="1500" height="631" loading="lazy"></div><p class="read">The comment and the artwork share the screen, so “the eye” needs no explaining.</p></div>
-        </div>
-      </div>
-    </section>
-    <section class="scene solo">
-      <div class="say"><h2>Start with the teacher</h2><p>Calls with students showed that a teacher’s feedback matters most. They feel less anxious sharing with a teacher than with other students.</p></div>
-      
+    <div class="gist">
+      <div><h2>Problem</h2><p>Projects were slow to open, and few people reached the comments at the bottom.</p></div>
+      <div><h2>What shipped</h2><p>A modal with the comments beside the artwork, and Skillshare’s first project built fully on React.</p></div>
+      <p class="line">Led the redesign, first half of 2019. Web.</p>
+    </div>
+    <section class="scene">
+      <div class="say"><h2>Keep people in the gallery</h2><p>Every project used to be a slow page load. A modal lets you look, close it and move on.</p></div>
+      <div class="show"><figure><a href="/img/project-modal/05-image-6.webp" data-zoom><img src="/img/project-modal/05-image-6.webp" alt="New project modal with artwork on the left and comments on the right" width="1500" height="978" loading="lazy"></a></figure></div>
     </section>
     <section class="scene">
-      <div class="say"><h2>Keep people in the gallery</h2><p>Opening a project used to mean a slow page load and a trip back. A modal lets you look, close it and move to the next one.</p></div>
-      <div class="show"><figure class="cut"><a href="/img/project-modal/05-image-6.webp" data-zoom><img src="/img/project-modal/05-image-6.webp" alt="New project modal with artwork on the left and comments on the right" width="1500" height="978" loading="lazy"></a></figure></div>
-    </section>
-    <section class="scene">
-      <div class="say"><h2>Put the feedback beside the work</h2><p>Comments, stats and class details live in one panel on the right. Teachers no longer have to comment from memory.</p></div>
+      <div class="say"><h2>Put feedback beside the work</h2><p>Teachers no longer have to comment from memory.</p></div>
       <div class="show"><figure><a href="/img/project-modal/06-image-7.webp" data-zoom><img src="/img/project-modal/06-image-7.webp" alt="Close-up of a teacher’s feedback next to a student’s portrait illustration" width="1500" height="631" loading="lazy"></a></figure></div>
     </section>
     <details class="full">
-      <summary><span>Read the full process</span><small>3 minute read, with every sketch and screen</small></summary>
+      <summary>Read the full process</summary>
       <section class="sec">
         <h3 class="h">Overview</h3>
         <div class="body">
@@ -122,19 +113,15 @@
       </section>
     </details>
     </article>
-    <nav class="next" aria-label="Next case study"><a class="tile t-teams" href="/user-management"><div class="txt"><p class="label">Next: the first invite</p><h2>Enterprise team management</h2><p class="org">Skillshare for Teams · Web</p></div><div class="media"><img src="/img/home/teams.webp" alt="" width="1006" height="824" loading="lazy"></div></a></nav>
+    <nav class="next" aria-label="Next case study"><a class="t-teams" href="/user-management"><span>Next</span>Enterprise team management</a></nav>
   </main>
 
   <footer class="wrap">
-    <section class="contact mark" aria-labelledby="contact-title">
-      <div class="blk slab dark">
-        <h2 id="contact-title">Let’s talk.</h2>
-        <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a><button class="btn copy" type="button" data-js hidden>Copy email</button></p>
-      </div>
-      <div class="blk"><a class="big" href="/Federico_Nigro_Res_2025.pdf">Résumé <span aria-hidden="true">→</span></a></div>
-      <div class="blk"><div class="split"><a class="big" href="https://www.linkedin.com/in/fedenigro">LinkedIn <span aria-hidden="true">→</span></a><a class="big" href="https://medium.com/@fnigro">Medium <span aria-hidden="true">→</span></a></div></div>
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s talk.</h2>
+      <p class="email"><a href="mailto:fmnigro@gmail.com">fmnigro@gmail.com</a></p>
+      <p class="links"><a href="/Federico_Nigro_Res_2025.pdf">Résumé</a><a href="https://www.linkedin.com/in/fedenigro">LinkedIn</a><a href="https://medium.com/@fnigro">Medium</a></p>
     </section>
-    <p class="site-footer">© Fede Nigro</p>
   </footer>
 </body>
 </html>
