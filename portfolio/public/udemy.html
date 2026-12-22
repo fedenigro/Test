@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="/css/style.css?v=6">
-  <script src="/js/site.js?v=6" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <script src="/js/site.js?v=7" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,11 +31,11 @@
   </header>
 
   <main id="main" class="wrap">
-    <article class="case">
-    <header class="case-top mark t-udemy">
+    <article class="case t-udemy">
+    <header class="case-top mark">
       <div class="blk slab"><div><h1>Augmenting account creation</h1><p>People were leaving before they knew what Udemy was. I redesigned their first minute in the app.</p></div><img src="/img/home/udemy.webp" alt="Three Udemy app screens: browsing courses, onboarding and logging in" width="1400" height="972"></div>
       <div class="blk"><dl class="facts"><div><dt>Company</dt><dd>Udemy</dd></div><div><dt>Platforms</dt><dd>iOS, Android</dd></div><div><dt>When</dt><dd>2016</dd></div><div><dt>Role</dt><dd>Research, testing and design</dd></div><div><dt>Team</dt><dd>Project manager, iOS and Android developers</dd></div></dl></div>
-      <div class="blk glance"><p class="lead">The first launch. You have a few seconds to say what the app is for.</p><div class="split"><div><h2>Problem</h2><p>28% of people bounced after downloading the app, and web users kept creating second accounts by mistake.</p></div><div><h2>What changed</h2><p>Onboarding that explains Udemy first, courses you can browse without an account, and separate paths to log in and sign up.</p></div></div></div>
+      <div class="blk glance"><div class="split"><div><h2>Problem</h2><p>28% of people bounced after downloading the app, and web users kept creating second accounts by mistake.</p></div><div><h2>What changed</h2><p>Onboarding that explains Udemy first, courses you can browse without an account, and separate paths to log in and sign up.</p></div></div></div>
     </header>
     <section class="try" aria-label="Try it" data-js hidden>
       <div class="blk">
@@ -48,71 +48,86 @@
         </div>
       </div>
     </section>
-    <section class="sec">
-      <h2>The brief</h2>
-      <div class="body">
-        <h3>What</h3><p>Redesign the sign in/up flow to reduce the bounce rate, improve conversion rate and reduce the creation of multiple accounts on an over 14 million user platform.</p>
-        <h3>How</h3><p>Competitive and comparative analysis, Usertesting.com on previous design, qualitative research, usability testing on new designs.</p><p>Tools: usertesting.com, leanplum, google analytics, sketch, craigslist</p>
-      </div>
+    <section class="scene">
+      <div class="say"><h2>Explain before you ask</h2><p>I sketched at least 15 versions and tested 3 with 6 people who had never heard of Udemy. Simple, abstract cards worked better than real screenshots.</p></div>
+      <div class="show"><div class="compare" role="group" aria-label="Onboarding"><div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div><div class="stage"><div class="off"><div class="phones"><figure><a href="/img/udemy/10-udemy-su-wf-1.webp" data-zoom><img src="/img/udemy/10-udemy-su-wf-1.webp" alt="Wireframe: Sharpen your skills" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/11-udemy-su-wf-2.webp" data-zoom><img src="/img/udemy/11-udemy-su-wf-2.webp" alt="Wireframe: Learn from experts" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/12-udemy-su-wf-3.webp" data-zoom><img src="/img/udemy/12-udemy-su-wf-3.webp" alt="Wireframe: Anytime, anywhere" width="600" height="1221" loading="lazy"></a></figure></div></div><div><div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/06-iphone6_ob_2.webp" data-zoom><img src="/img/udemy/06-iphone6_ob_2.webp" alt="Final onboarding: Learn from the Best" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/07-iphone6_ob_1.webp" data-zoom><img src="/img/udemy/07-iphone6_ob_1.webp" alt="Final onboarding: Go at Your Own Pace" width="600" height="1243" loading="lazy"></a></figure></div></div></div></div></div>
     </section>
-    <section class="sec">
-      <h2>The final onboarding</h2>
-      <div class="body">
-        <div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/06-iphone6_ob_2.webp" data-zoom><img src="/img/udemy/06-iphone6_ob_2.webp" alt="Final onboarding: Learn from the Best" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/07-iphone6_ob_1.webp" data-zoom><img src="/img/udemy/07-iphone6_ob_1.webp" alt="Final onboarding: Go at Your Own Pace" width="600" height="1243" loading="lazy"></a></figure></div>
-      </div>
+    <section class="scene">
+      <div class="say"><h2>Separate the two doors</h2><p>Logging in and signing up looked nearly identical, so returning users made second accounts by mistake. I split the paths and rewrote the buttons.</p></div>
+      <div class="show"><figure><a href="/img/udemy/08-image-asset.webp" data-zoom><img src="/img/udemy/08-image-asset.webp" alt="Old login and sign-up flows drawn one above the other, nearly identical" width="1230" height="638" loading="lazy"></a><figcaption>Before: the two flows, one above the other</figcaption></figure></div>
     </section>
-    <section class="sec">
-      <h2>Overview</h2>
-      <div class="body">
-        <p>Udemy’s mobile app was experiencing a bounce rate of 28% upon download. In addition, web first users were mistakenly creating multiple accounts when logging into the app leading to an overwhelming number of support tickets. We had a clear understanding that in order to create a good cross-platform experience users needed to create a Udemy account or be able to login into their existing account without friction.</p>
-      </div>
+    <section class="scene">
+      <div class="say"><h2>Let go of the pretty one</h2><p>My first design was calmer and on trend, but it didn’t fit the product. The second went back to Udemy’s green, and it felt like Udemy.</p></div>
+      <div class="show"><div class="compare" role="group" aria-label="Visual design"><div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div><div class="stage"><div class="off"><div class="phones"><figure><a href="/img/udemy/13-udemy-sup-1.webp" data-zoom><img src="/img/udemy/13-udemy-sup-1.webp" alt="Early visual design: dark green onboarding" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/14-udemy-sup-2.webp" data-zoom><img src="/img/udemy/14-udemy-sup-2.webp" alt="Early visual design: continue with email, Facebook or Google" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/15-udemy-sup-3.webp" data-zoom><img src="/img/udemy/15-udemy-sup-3.webp" alt="Early visual design: create an account form" width="600" height="1254" loading="lazy"></a></figure></div></div><div><div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/18-udemy-sup-5.webp" data-zoom><img src="/img/udemy/18-udemy-sup-5.webp" alt="iOS: log in options" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/20-udemy-sup-7.webp" data-zoom><img src="/img/udemy/20-udemy-sup-7.webp" alt="iOS: create an account form" width="600" height="1254" loading="lazy"></a></figure></div></div></div></div></div>
     </section>
-    <section class="sec">
-      <h2>Process</h2>
-      <div class="body">
-        <h3>Research</h3>
-        <p>I went back and dug up the research on all previous attempts to fix this problem in the past. My first week was spent understanding what was wrong with it and developing hypothesis on what could be better.</p>
-        <h3>Hypothesis</h3>
-        <p>First time users do not understand the value proposition before creating an account. Returning users often create multiple accounts by mistake due to confusing copy. Lack of error feedback makes it difficult to know when you've made a mistake.</p>
-        <figure><a href="/img/udemy/08-image-asset.webp" data-zoom><img src="/img/udemy/08-image-asset.webp" alt="Old login and sign-up flows drawn one above the other, nearly identical" width="1230" height="638" loading="lazy"></a></figure>
-        <h3>Validation</h3>
-        <p>I conducted user testing on the current design to learn and validate my hypothesis. Talking to our users was helpful, but I felt I was missing part of the story, so I also reached out to the support team in search for more answers. It turns out that they had heard many of the issues I was trying to address from our existing users. This is what I learned from it:</p>
-        <ul>
+    <details class="full">
+      <summary><span>Read the full process</span><small>3 minute read, with every sketch and screen</small></summary>
+      <section class="sec">
+        <h3 class="h">The brief</h3>
+        <div class="body">
+          <h4>What</h4><p>Redesign the sign in/up flow to reduce the bounce rate, improve conversion rate and reduce the creation of multiple accounts on an over 14 million user platform.</p>
+          <h4>How</h4><p>Competitive and comparative analysis, Usertesting.com on previous design, qualitative research, usability testing on new designs.</p><p>Tools: usertesting.com, leanplum, google analytics, sketch, craigslist</p>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">The final onboarding</h3>
+        <div class="body">
+          <div class="phones"><figure><a href="/img/udemy/05-image-asset.webp" data-zoom><img src="/img/udemy/05-image-asset.webp" alt="Final onboarding: Take Video Courses" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/06-iphone6_ob_2.webp" data-zoom><img src="/img/udemy/06-iphone6_ob_2.webp" alt="Final onboarding: Learn from the Best" width="600" height="1243" loading="lazy"></a></figure><figure><a href="/img/udemy/07-iphone6_ob_1.webp" data-zoom><img src="/img/udemy/07-iphone6_ob_1.webp" alt="Final onboarding: Go at Your Own Pace" width="600" height="1243" loading="lazy"></a></figure></div>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">Overview</h3>
+        <div class="body">
+          <p>Udemy’s mobile app was experiencing a bounce rate of 28% upon download. In addition, web first users were mistakenly creating multiple accounts when logging into the app leading to an overwhelming number of support tickets. We had a clear understanding that in order to create a good cross-platform experience users needed to create a Udemy account or be able to login into their existing account without friction.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">Process</h3>
+        <div class="body">
+          <h4>Research</h4>
+          <p>I went back and dug up the research on all previous attempts to fix this problem in the past. My first week was spent understanding what was wrong with it and developing hypothesis on what could be better.</p>
+          <h4>Hypothesis</h4>
+          <p>First time users do not understand the value proposition before creating an account. Returning users often create multiple accounts by mistake due to confusing copy. Lack of error feedback makes it difficult to know when you've made a mistake.</p>
+          <figure><a href="/img/udemy/08-image-asset.webp" data-zoom><img src="/img/udemy/08-image-asset.webp" alt="Old login and sign-up flows drawn one above the other, nearly identical" width="1230" height="638" loading="lazy"></a></figure>
+          <h4>Validation</h4>
+          <p>I conducted user testing on the current design to learn and validate my hypothesis. Talking to our users was helpful, but I felt I was missing part of the story, so I also reached out to the support team in search for more answers. It turns out that they had heard many of the issues I was trying to address from our existing users. This is what I learned from it:</p>
+          <ul>
 <li>New users did not know what the app was about by just looking at the sign in/splash screen</li>
 <li>Most wanted to browse or learn more before moving forward</li>
 <li>Ambiguous copy made users confused about what action to take next</li>
 <li>As shown in the flow, sign up and sign in processes are similar enough to get users confused as to in which they are.</li>
 </ul>
-        <figure><a href="/img/udemy/09-image-asset.webp" data-zoom><img src="/img/udemy/09-image-asset.webp" alt="Map of the redesigned flow with every entry point" width="1500" height="1635" loading="lazy"></a></figure>
-        <h3>Design</h3>
-        <p>I went ahead and mapped the flow addressing the copy on the buttons, all entry points and separating sign in from sign up in a way that was more clear to understand. I got great internal feedback on it, but also a suggestion to focus on the screens before the signup screen (on-boarding, non existent at that point)</p>
-        <h3>On-boarding Design</h3>
-        <p>After juggling with at least 15 wireframe versions I picked 3 that captured all the main ideas that I wanted to test. The first one had little information and users were dropped right into the app, the second offered a bit more context and the third really stated the value proposition of the app. All three followed with somewhat similar signin/up flows that were meant to test friction.</p>
-        <div class="phones"><figure><a href="/img/udemy/10-udemy-su-wf-1.webp" data-zoom><img src="/img/udemy/10-udemy-su-wf-1.webp" alt="Wireframe: Sharpen your skills" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/11-udemy-su-wf-2.webp" data-zoom><img src="/img/udemy/11-udemy-su-wf-2.webp" alt="Wireframe: Learn from experts" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/12-udemy-su-wf-3.webp" data-zoom><img src="/img/udemy/12-udemy-su-wf-3.webp" alt="Wireframe: Anytime, anywhere" width="600" height="1221" loading="lazy"></a></figure></div>
-        <h3>User testing</h3>
-        <p>With the research team being tied up, I offered to take on the recruiting and research. I recruited 6 candidates that had never heard of Udemy, and the main goal was to evaluate whether or not they would be able to tell me what Udemy was from the first screens and if that created enough value for them to create an account (addressing the bounce and conversion rates). This is what I learned:</p>
-        <ul>
+          <figure><a href="/img/udemy/09-image-asset.webp" data-zoom><img src="/img/udemy/09-image-asset.webp" alt="Map of the redesigned flow with every entry point" width="1500" height="1635" loading="lazy"></a></figure>
+          <h4>Design</h4>
+          <p>I went ahead and mapped the flow addressing the copy on the buttons, all entry points and separating sign in from sign up in a way that was more clear to understand. I got great internal feedback on it, but also a suggestion to focus on the screens before the signup screen (on-boarding, non existent at that point)</p>
+          <h4>On-boarding Design</h4>
+          <p>After juggling with at least 15 wireframe versions I picked 3 that captured all the main ideas that I wanted to test. The first one had little information and users were dropped right into the app, the second offered a bit more context and the third really stated the value proposition of the app. All three followed with somewhat similar signin/up flows that were meant to test friction.</p>
+          <div class="phones"><figure><a href="/img/udemy/10-udemy-su-wf-1.webp" data-zoom><img src="/img/udemy/10-udemy-su-wf-1.webp" alt="Wireframe: Sharpen your skills" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/11-udemy-su-wf-2.webp" data-zoom><img src="/img/udemy/11-udemy-su-wf-2.webp" alt="Wireframe: Learn from experts" width="600" height="1221" loading="lazy"></a></figure><figure><a href="/img/udemy/12-udemy-su-wf-3.webp" data-zoom><img src="/img/udemy/12-udemy-su-wf-3.webp" alt="Wireframe: Anytime, anywhere" width="600" height="1221" loading="lazy"></a></figure></div>
+          <h4>User testing</h4>
+          <p>With the research team being tied up, I offered to take on the recruiting and research. I recruited 6 candidates that had never heard of Udemy, and the main goal was to evaluate whether or not they would be able to tell me what Udemy was from the first screens and if that created enough value for them to create an account (addressing the bounce and conversion rates). This is what I learned:</p>
+          <ul>
 <li>Provide little information and users will drop when confronted with signup as the only option</li>
 <li>If users get dropped right in the app, they will feel overwhelmed and likely drop</li>
 <li>Giving a snapshot of what to expect is most successful; however, actual UI screenshots tend to confuse the user rather than aid their onboarding. Users are more responsive to abstract, easier to digest information</li>
 <li>Most users don't differentiate sign in from sign up</li>
 <li>100% of the users I tested avoided signing up with social media</li>
 </ul>
-        <h3>Design</h3>
-        <p>This is one of the first designs I presented. The intention was to combine some brand colors and create a more soothing experience. What I didn't realize was that while this was more in line with current trends, it didn't fit the product as a whole. On the second solution I opted for a slight gradient, combining the brand green with another shade used specifically on mobile. The result was a much cleaner UI that did not feel completely disconnected from the product.</p>
-        <div class="phones"><figure><a href="/img/udemy/13-udemy-sup-1.webp" data-zoom><img src="/img/udemy/13-udemy-sup-1.webp" alt="Early visual design: dark green onboarding" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/14-udemy-sup-2.webp" data-zoom><img src="/img/udemy/14-udemy-sup-2.webp" alt="Early visual design: continue with email, Facebook or Google" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/15-udemy-sup-3.webp" data-zoom><img src="/img/udemy/15-udemy-sup-3.webp" alt="Early visual design: create an account form" width="600" height="1254" loading="lazy"></a></figure></div>
-      </div>
-    </section>
-    <section class="sec">
-      <h2>The Result</h2>
-      <div class="body">
-        <figure><video src="/img/udemy/onboarding-motion.mp4" poster="/img/udemy/onboarding-motion.webp" width="800" height="600" muted loop playsinline controls preload="none" aria-label="Walking through the final onboarding and login"></video><figcaption>The final flow in motion</figcaption></figure>
-        <h3>iOS</h3>
-        <div class="phones"><figure><a href="/img/udemy/17-udemy-sup-4.webp" data-zoom><img src="/img/udemy/17-udemy-sup-4.webp" alt="iOS: featured courses with a sign-in bar" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/18-udemy-sup-5.webp" data-zoom><img src="/img/udemy/18-udemy-sup-5.webp" alt="iOS: log in options" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/19-udemy-sup-6.webp" data-zoom><img src="/img/udemy/19-udemy-sup-6.webp" alt="iOS: invalid email error shown at the top" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/20-udemy-sup-7.webp" data-zoom><img src="/img/udemy/20-udemy-sup-7.webp" alt="iOS: create an account form" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/21-udemy-sup-8.webp" data-zoom><img src="/img/udemy/21-udemy-sup-8.webp" alt="iOS: login successful, with a prompt to turn on notifications" width="600" height="1254" loading="lazy"></a></figure></div>
-        <h3>Android</h3>
-        <div class="phones"><figure><a href="/img/udemy/22-udemy-sup-android-1.webp" data-zoom><img src="/img/udemy/22-udemy-sup-android-1.webp" alt="Android: featured courses" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/23-udemy-sup-android-2.webp" data-zoom><img src="/img/udemy/23-udemy-sup-android-2.webp" alt="Android: log in options" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/24-udemy-sup-android-3.webp" data-zoom><img src="/img/udemy/24-udemy-sup-android-3.webp" alt="Android: enter your email to log in" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/25-udemy-sup-android-4.webp" data-zoom><img src="/img/udemy/25-udemy-sup-android-4.webp" alt="Android: error saying the email is taken by another account" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/26-udemy-sup-android-5.webp" data-zoom><img src="/img/udemy/26-udemy-sup-android-5.webp" alt="Android: empty create an account form" width="600" height="1245" loading="lazy"></a></figure></div>
-      </div>
-    </section>
+          <h4>Design</h4>
+          <p>This is one of the first designs I presented. The intention was to combine some brand colors and create a more soothing experience. What I didn't realize was that while this was more in line with current trends, it didn't fit the product as a whole. On the second solution I opted for a slight gradient, combining the brand green with another shade used specifically on mobile. The result was a much cleaner UI that did not feel completely disconnected from the product.</p>
+          <div class="phones"><figure><a href="/img/udemy/13-udemy-sup-1.webp" data-zoom><img src="/img/udemy/13-udemy-sup-1.webp" alt="Early visual design: dark green onboarding" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/14-udemy-sup-2.webp" data-zoom><img src="/img/udemy/14-udemy-sup-2.webp" alt="Early visual design: continue with email, Facebook or Google" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/15-udemy-sup-3.webp" data-zoom><img src="/img/udemy/15-udemy-sup-3.webp" alt="Early visual design: create an account form" width="600" height="1254" loading="lazy"></a></figure></div>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">The Result</h3>
+        <div class="body">
+          <figure><video src="/img/udemy/onboarding-motion.mp4" poster="/img/udemy/onboarding-motion.webp" width="800" height="600" muted loop playsinline controls preload="none" aria-label="Walking through the final onboarding and login"></video><figcaption>The final flow in motion</figcaption></figure>
+          <h4>iOS</h4>
+          <div class="phones"><figure><a href="/img/udemy/17-udemy-sup-4.webp" data-zoom><img src="/img/udemy/17-udemy-sup-4.webp" alt="iOS: featured courses with a sign-in bar" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/18-udemy-sup-5.webp" data-zoom><img src="/img/udemy/18-udemy-sup-5.webp" alt="iOS: log in options" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/19-udemy-sup-6.webp" data-zoom><img src="/img/udemy/19-udemy-sup-6.webp" alt="iOS: invalid email error shown at the top" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/20-udemy-sup-7.webp" data-zoom><img src="/img/udemy/20-udemy-sup-7.webp" alt="iOS: create an account form" width="600" height="1254" loading="lazy"></a></figure><figure><a href="/img/udemy/21-udemy-sup-8.webp" data-zoom><img src="/img/udemy/21-udemy-sup-8.webp" alt="iOS: login successful, with a prompt to turn on notifications" width="600" height="1254" loading="lazy"></a></figure></div>
+          <h4>Android</h4>
+          <div class="phones"><figure><a href="/img/udemy/22-udemy-sup-android-1.webp" data-zoom><img src="/img/udemy/22-udemy-sup-android-1.webp" alt="Android: featured courses" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/23-udemy-sup-android-2.webp" data-zoom><img src="/img/udemy/23-udemy-sup-android-2.webp" alt="Android: log in options" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/24-udemy-sup-android-3.webp" data-zoom><img src="/img/udemy/24-udemy-sup-android-3.webp" alt="Android: enter your email to log in" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/25-udemy-sup-android-4.webp" data-zoom><img src="/img/udemy/25-udemy-sup-android-4.webp" alt="Android: error saying the email is taken by another account" width="600" height="1245" loading="lazy"></a></figure><figure><a href="/img/udemy/26-udemy-sup-android-5.webp" data-zoom><img src="/img/udemy/26-udemy-sup-android-5.webp" alt="Android: empty create an account form" width="600" height="1245" loading="lazy"></a></figure></div>
+        </div>
+      </section>
+    </details>
     </article>
     <nav class="next" aria-label="Next case study"><a class="tile t-redbooth" href="/redbooth-freemium-1"><div class="txt"><p class="label">Next: the way out</p><h2>Creating a downgrade experience</h2><p class="org">Redbooth · Web</p></div><div class="media"><img src="/img/home/redbooth.webp" alt="" width="1024" height="862" loading="lazy"></div></a></nav>
   </main>

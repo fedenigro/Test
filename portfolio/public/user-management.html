@@ -18,8 +18,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="/css/style.css?v=6">
-  <script src="/js/site.js?v=6" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <script src="/js/site.js?v=7" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,81 +31,116 @@
   </header>
 
   <main id="main" class="wrap">
-    <article class="case">
-    <header class="case-top mark t-teams">
+    <article class="case t-teams">
+    <header class="case-top mark">
       <div class="blk slab"><div><h1>Enterprise team management</h1><p>Turning an outdated proof of concept into a place where admins can invite, manage and understand their team.</p></div><img src="/img/home/teams.webp" alt="Skillshare for Teams insights page showing an onboarding funnel and skills learned" width="1006" height="824"></div>
       <div class="blk"><dl class="facts"><div><dt>Company</dt><dd>Skillshare for Teams</dd></div><div><dt>Platform</dt><dd>Web</dd></div><div><dt>Role</dt><dd>Lead product designer: UX and UI, information architecture, strategy</dd></div><div><dt>Team</dt><dd>Product manager, 6 engineers</dd></div></dl></div>
-      <div class="blk glance"><p class="lead">The first invite. A team plan is worth nothing until the team is on it.</p><div class="split"><div><h2>Problem</h2><p>The old tool was too outdated to improve, and Sales had little to say when prospects asked about managing a team.</p></div><div><h2>What I designed</h2><p>A guided first visit, a member list with search and filters, and an insights view that helps admins see their return.</p></div></div></div>
+      <div class="blk glance"><div class="split"><div><h2>Problem</h2><p>The old tool was too outdated to improve, and Sales had little to say when prospects asked about managing a team.</p></div><div><h2>What I designed</h2><p>A guided first visit, a member list with search and filters, and an insights view that helps admins see their return.</p></div></div></div>
     </header>
     <section class="try" aria-label="Try it" data-js hidden>
       <div class="blk">
-        <div class="try-head"><h2>Try it: before and after</h2><p>The first thing an admin sees after buying a plan. Switch between the two and look for what to do next.</p></div>
-        <div class="compare" role="group" aria-label="First screen after purchase">
-        <div class="seg" data-js hidden><button type="button" aria-pressed="true">Before</button><button type="button" aria-pressed="false">After</button></div>
-        <div class="stage">
-          <figure class="plain"><a href="/img/user-management/02-frame-350.webp" data-zoom><img src="/img/user-management/02-frame-350.webp" alt="Old confirmation page split between a welcome message and marketing copy" width="1500" height="1186" loading="lazy"></a><figcaption>Before: a page to read</figcaption></figure>
-          <figure class="plain off"><a href="/img/user-management/03-frame-351.webp" data-zoom><img src="/img/user-management/03-frame-351.webp" alt="New confirmation modal with one action: Invite Your Team" width="1500" height="1186" loading="lazy"></a><figcaption>After: one thing to do</figcaption></figure>
+        <div class="try-head"><h2>Try it: read the funnel, then act on it</h2><p>In the final design, every gap in the chart comes with a way to close it. The numbers are sample data from the mockup.</p></div>
+        <div class="funnel" data-demo="funnel">
+          <h3>Onboarding Funnel</h3>
+          <dl class="bars"><div data-k="seats" style="--v:32"><dd>32</dd><dt>Total Seats</dt></div><div data-k="sent" style="--v:16"><dd>16</dd><dt>Invitations Sent</dt></div><div data-k="joined" style="--v:8"><dd>8</dd><dt>Members Joined</dt></div><div data-k="learning" style="--v:6"><dd>6</dd><dt>Members Learning</dt></div></dl>
+          <div class="act"><p role="status"></p><div class="btns"><button class="btn" type="button" data-act="invite">Invite Members</button><button class="btn" type="button" data-act="resend">Resend Invitations</button><button class="btn" type="button" data-act="reset" hidden>Start again</button></div></div>
         </div>
       </div>
-      </div>
     </section>
-    <section class="sec">
-      <h2>Context</h2>
-      <div class="body">
-        <p>Our enterprise product offering has been relying on a proof of concept that is too outdated to improve. Other than our great content, Sales has little to speak to when prospective clients ask about team management features.</p>
-      </div>
+    <section class="scene">
+      <div class="say"><h2>Give the first visit one job</h2><p>The old confirmation page asked admins to read. The new one asks them to invite their team.</p></div>
+      <div class="show"><div class="compare" role="group" aria-label="Purchase confirmation">
+        <div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div>
+        <div class="stage">
+          <figure class="plain off"><a href="/img/user-management/02-frame-350.webp" data-zoom><img src="/img/user-management/02-frame-350.webp" alt="Old confirmation page split between a welcome message and marketing copy" width="1500" height="1186" loading="lazy"></a><figcaption>Old confirmation page</figcaption></figure>
+          <figure class="plain"><a href="/img/user-management/03-frame-351.webp" data-zoom><img src="/img/user-management/03-frame-351.webp" alt="New confirmation modal with one action: Invite Your Team" width="1500" height="1186" loading="lazy"></a><figcaption>New confirmation modal</figcaption></figure>
+        </div>
+      </div></div>
     </section>
-    <section class="sec">
-      <h2>Goal</h2>
-      <div class="body">
-        <p>Migrate the current team management page to react while adding basic search and filter functionality. Build a platform that can scale with future team admin features</p>
-      </div>
+    <section class="scene">
+      <div class="say"><h2>Invite everyone at once</h2><p>Inviting lived inside account settings. Now it’s a focused step: paste a list of emails, or upload a file.</p></div>
+      <div class="show"><div class="compare" role="group" aria-label="First visit to team management">
+        <div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div>
+        <div class="stage">
+          <figure class="plain off"><a href="/img/user-management/04-frame-352.webp" data-zoom><img src="/img/user-management/04-frame-352.webp" alt="Old team administration, buried in account settings" width="1500" height="1186" loading="lazy"></a><figcaption>Old team management, first visit</figcaption></figure>
+          <figure class="plain"><a href="/img/user-management/05-frame-353.webp" data-zoom><img src="/img/user-management/05-frame-353.webp" alt="New invite modal where admins can paste a list of emails or upload a CSV" width="1500" height="1186" loading="lazy"></a><figcaption>New team management, first visit: invite users</figcaption></figure>
+        </div>
+      </div></div>
     </section>
-    <section class="sec">
-      <h2>A guided experience for self-serve clients</h2>
-      <div class="body">
-        <p>The old confirmation page asked people to read. The new one is a modal with a single action, and it leads straight into inviting the team.</p>
-      </div>
+    <section class="scene">
+      <div class="say"><h2>Make a growing team manageable</h2><p>Members get their own page, with search and filters for role and status.</p></div>
+      <div class="show"><figure><a href="/img/user-management/08-frame-356.webp" data-zoom><img src="/img/user-management/08-frame-356.webp" alt="Member list with a filters panel for role and status" width="1500" height="1186" loading="lazy"></a></figure></div>
     </section>
-    <section class="sec">
-      <h2>Focusing on one task at a time</h2>
-      <div class="body">
-        <div class="compare" role="group" aria-label="First visit to team management">
+    <section class="scene">
+      <div class="say"><h2>Show what the plan is worth</h2><p>Sales had little to say when prospects asked about managing a team. Insights give them something to show: who joined, what they learn and how much they watch.</p></div>
+      <div class="show"><figure><a href="/img/user-management/11-frame-358.webp" data-zoom><img src="/img/user-management/11-frame-358.webp" alt="Insights: engagement overview with minutes watched over time" width="1500" height="1186" loading="lazy"></a></figure></div>
+    </section>
+    <details class="full">
+      <summary><span>Read the full process</span><small>1 minute read, with every sketch and screen</small></summary>
+      <section class="sec">
+        <h3 class="h">Context</h3>
+        <div class="body">
+          <p>Our enterprise product offering has been relying on a proof of concept that is too outdated to improve. Other than our great content, Sales has little to speak to when prospective clients ask about team management features.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">Goal</h3>
+        <div class="body">
+          <p>Migrate the current team management page to react while adding basic search and filter functionality. Build a platform that can scale with future team admin features</p>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">A guided experience for self-serve clients</h3>
+        <div class="body">
+          <div class="compare" role="group" aria-label="Purchase confirmation">
+        <div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div>
+        <div class="stage">
+          <figure class="plain off"><a href="/img/user-management/02-frame-350.webp" data-zoom><img src="/img/user-management/02-frame-350.webp" alt="Old confirmation page split between a welcome message and marketing copy" width="1500" height="1186" loading="lazy"></a><figcaption>Old confirmation page</figcaption></figure>
+          <figure class="plain"><a href="/img/user-management/03-frame-351.webp" data-zoom><img src="/img/user-management/03-frame-351.webp" alt="New confirmation modal with one action: Invite Your Team" width="1500" height="1186" loading="lazy"></a><figcaption>New confirmation modal</figcaption></figure>
+        </div>
+      </div>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">Focusing on one task at a time</h3>
+        <div class="body">
+          <div class="compare" role="group" aria-label="First visit to team management">
         <div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div>
         <div class="stage">
           <figure class="plain off"><a href="/img/user-management/04-frame-352.webp" data-zoom><img src="/img/user-management/04-frame-352.webp" alt="Old team administration, buried in account settings" width="1500" height="1186" loading="lazy"></a><figcaption>Old team management, first visit</figcaption></figure>
           <figure class="plain"><a href="/img/user-management/05-frame-353.webp" data-zoom><img src="/img/user-management/05-frame-353.webp" alt="New invite modal where admins can paste a list of emails or upload a CSV" width="1500" height="1186" loading="lazy"></a><figcaption>New team management, first visit: invite users</figcaption></figure>
         </div>
       </div>
-      </div>
-    </section>
-    <section class="sec">
-      <h2>A place where Admins can easily manage their team</h2>
-      <div class="body">
-        <div class="compare" role="group" aria-label="Managing the team">
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">A place where Admins can easily manage their team</h3>
+        <div class="body">
+          <div class="compare" role="group" aria-label="Managing the team">
         <div class="seg" data-js hidden><button type="button" aria-pressed="false">Before</button><button type="button" aria-pressed="true">After</button></div>
         <div class="stage">
           <figure class="plain off"><a href="/img/user-management/06-frame-354.webp" data-zoom><img src="/img/user-management/06-frame-354.webp" alt="Old team administration, buried in account settings" width="1500" height="1186" loading="lazy"></a><figcaption>Old team management</figcaption></figure>
           <figure class="plain"><a href="/img/user-management/07-frame-355.webp" data-zoom><img src="/img/user-management/07-frame-355.webp" alt="New team members page with its own navigation, search and filters" width="1500" height="1186" loading="lazy"></a><figcaption>New team management</figcaption></figure>
         </div>
       </div>
-      </div>
-    </section>
-    <section class="sec">
-      <h2>Robust features that allow us to be more competitive</h2>
-      <div class="body">
-        <figure><a href="/img/user-management/08-frame-356.webp" data-zoom><img src="/img/user-management/08-frame-356.webp" alt="Member list with a filters panel for role and status" width="1500" height="1186" loading="lazy"></a></figure>
-      </div>
-    </section>
-    <section class="sec">
-      <h2>A brand new way to learn about your team’s performance and determine ROI</h2>
-      <div class="body">
-        <figure><a href="/img/user-management/09-frame-357.webp" data-zoom><img src="/img/user-management/09-frame-357.webp" alt="Insights: onboarding funnel, action items and skills learned" width="1500" height="1186" loading="lazy"></a></figure>
-        <figure><a href="/img/user-management/10-frame-359.webp" data-zoom><img src="/img/user-management/10-frame-359.webp" alt="Insights: learning paths with minutes watched and completion" width="1500" height="1186" loading="lazy"></a></figure>
-        <figure><a href="/img/user-management/11-frame-358.webp" data-zoom><img src="/img/user-management/11-frame-358.webp" alt="Insights: engagement overview with minutes watched over time" width="1500" height="1186" loading="lazy"></a></figure>
-        <figure><a href="/img/user-management/12-frame-360.webp" data-zoom><img src="/img/user-management/12-frame-360.webp" alt="Insights: members taking one learning path" width="1500" height="1186" loading="lazy"></a></figure>
-      </div>
-    </section>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">Robust features that allow us to be more competitive</h3>
+        <div class="body">
+          <figure><a href="/img/user-management/08-frame-356.webp" data-zoom><img src="/img/user-management/08-frame-356.webp" alt="Member list with a filters panel for role and status" width="1500" height="1186" loading="lazy"></a></figure>
+        </div>
+      </section>
+      <section class="sec">
+        <h3 class="h">A brand new way to learn about your team’s performance and determine ROI</h3>
+        <div class="body">
+          <figure><a href="/img/user-management/09-frame-357.webp" data-zoom><img src="/img/user-management/09-frame-357.webp" alt="Insights: onboarding funnel, action items and skills learned" width="1500" height="1186" loading="lazy"></a></figure>
+          <figure><a href="/img/user-management/10-frame-359.webp" data-zoom><img src="/img/user-management/10-frame-359.webp" alt="Insights: learning paths with minutes watched and completion" width="1500" height="1186" loading="lazy"></a></figure>
+          <figure><a href="/img/user-management/11-frame-358.webp" data-zoom><img src="/img/user-management/11-frame-358.webp" alt="Insights: engagement overview with minutes watched over time" width="1500" height="1186" loading="lazy"></a></figure>
+          <figure><a href="/img/user-management/12-frame-360.webp" data-zoom><img src="/img/user-management/12-frame-360.webp" alt="Insights: members taking one learning path" width="1500" height="1186" loading="lazy"></a></figure>
+        </div>
+      </section>
+    </details>
     </article>
     <nav class="next" aria-label="Next case study"><a class="tile t-udemy" href="/udemy"><div class="txt"><p class="label">Next: the first launch</p><h2>Augmenting account creation</h2><p class="org">Udemy · iOS, Android</p></div><div class="media"><img src="/img/home/udemy.webp" alt="" width="1400" height="972" loading="lazy"></div></a></nav>
   </main>

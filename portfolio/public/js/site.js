@@ -9,29 +9,53 @@
   document.documentElement.classList.add("js");
   $$("[data-js]").forEach(function (el) { el.hidden = false; });
 
-  /* Home: visitors say what they are looking for, the work reorders and says why */
-  var picker = $(".picker");
-  if (picker) {
-    var list = $(".work"), items = $$(":scope > li", list), status = $(".status", picker), chips = $$(".chip", picker);
-    var idle = status.textContent;
-    var apply = function () {
-      var on = chips.filter(pressed).map(function (c) { return c.dataset.tag; });
-      var scored = items.map(function (li, i) {
-        var why = JSON.parse(li.dataset.why), hits = on.filter(function (t) { return why[t]; });
-        return { li: li, i: i, n: hits.length + (hits.indexOf(Object.keys(why)[0]) > -1 ? .5 : 0), text: hits.length ? why[hits[0]] : "" };
-      }).sort(function (a, b) { return b.n - a.n || a.i - b.i; });
-      var dom = function () {
-        scored.forEach(function (s) {
-          list.appendChild(s.li);
-          var w = $(".why", s.li); w.hidden = !s.n; w.textContent = s.text;
-        });
-      };
-      if (document.startViewTransition && !calm) document.startViewTransition(dom); else dom();
-      var n = scored.filter(function (s) { return s.n; }).length;
-      status.textContent = on.length ? n + (n === 1 ? " project matches" : " projects match") + ", shown first. The rest are still below." : idle;
+  /* Home: panels stack while scrolling. Keep a focused control from hiding under the next panel. */
+  var panels = $$(".panel");
+  panels.forEach(function (p, i) {
+    var home = function () { var y = p.parentNode.getBoundingClientRect().top + scrollY; for (var n = 0; n < i; n++) y += panels[n].offsetHeight + parseFloat(getComputedStyle(p.parentNode).rowGap); return y - 12; };
+    p.addEventListener("focusin", function (e) {
+      if (!e.target.matches(":focus-visible")) return;
+      var r = e.target.getBoundingClientRect(), hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+      if (getComputedStyle(p).position === "sticky" && (!hit || !p.contains(hit))) scrollTo({ top: home(), behavior: "instant" });
+    });
+    $$('a[href="#' + p.id + '"]').forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); scrollTo({ top: home(), behavior: calm ? "instant" : "smooth" }); $(".btn", p).focus({ preventScroll: true }); }); });
+    $(".txt .btn", p).addEventListener("click", function () { p.style.viewTransitionName = "stage"; });
+  });
+  addEventListener("pageshow", function () { panels.forEach(function (p) { p.style.viewTransitionName = ""; }); });
+
+  /* Home: topics change the page as you tap */
+  var mini = $("[data-demo=mini]");
+  if (mini) {
+    var mt = $$(".topic", mini), picks = [], out = $(".feed-row", mini), why = $(".because", mini);
+    var name = function (b) { return $("span", b).textContent; };
+    var fill = function () {
+      var prev = $$("p", out).map(function (p) { return p.textContent; });
+      out.textContent = "";
+      picks.concat(mt.filter(function (b) { return picks.indexOf(b) < 0; })).slice(0, 4).forEach(function (b, i) {
+        var d = document.createElement("div"), p = document.createElement("p"); p.textContent = name(b); d.append($("img", b).cloneNode(), p);
+        if (prev[i] === p.textContent) d.style.animation = "none"; d.style.setProperty("--i", i); out.appendChild(d);
+      });
+      why.textContent = "Your home page: " + (picks.length ? "because you like " + picks.slice(0, 3).map(name).join(", ") : "popular on Skillshare");
     };
-    chips.forEach(function (c) { c.addEventListener("click", function () { press(c, !pressed(c)); apply(); }); });
+    mt.forEach(function (b) { b.addEventListener("click", function () { var at = picks.indexOf(b); if (at < 0) picks.unshift(b); else picks.splice(at, 1); press(b, at < 0); fill(); }); });
+    fill();
   }
+
+  /* The funnel: gaps come with an action */
+  $$("[data-demo=funnel]").forEach(function (f) {
+    var start = { sent: 16, joined: 8, learning: 6 }, v, say = $(".act p", f), b = function (k) { return $("[data-act=" + k + "]", f); };
+    var draw = function () {
+      ["sent", "joined", "learning"].forEach(function (k) { var d = $("[data-k=" + k + "]", f); d.style.setProperty("--v", v[k]); $("dd", d).textContent = v[k]; });
+      var free = 32 - v.sent, wait = v.sent - v.joined;
+      $("[data-k=sent]", f).classList.toggle("hot", free > 0); $("[data-k=joined]", f).classList.toggle("hot", !free && wait > 0);
+      b("invite").hidden = !free; b("resend").hidden = !wait; b("reset").hidden = free + wait > 0;
+      say.textContent = [free && free + " seats available", wait && wait + " pending invitations"].filter(Boolean).join(", ") || "Every seat is filled. Next: get " + (32 - v.learning) + " members learning.";
+    };
+    var act = function (k, fn) { b(k).addEventListener("click", function () { fn(); draw(); if (b(k).hidden) $(".act .btn:not([hidden])", f).focus({ preventScroll: true }); }); };
+    act("invite", function () { v.sent = 32; }); act("resend", function () { v.joined = v.sent; });
+    act("reset", function () { v = Object.assign({}, start); });
+    v = Object.assign({}, start); draw();
+  });
 
   /* Before / after */
   $$(".compare").forEach(function (box) {
@@ -75,13 +99,12 @@
   }
 
   /* Try: phone prototype, real screens with tappable areas in % of the image */
-  var proto = $(".proto");
-  if (proto) {
+  $$(".proto").forEach(function (proto) {
     var S = JSON.parse($("script", proto).textContent), img = $(".phone img", proto), phone = $(".phone", proto), h = $(".say h3", proto), p = $(".say p", proto), back = $(".back", proto), trail = [], cur = "";
     Object.keys(S).forEach(function (k) { S[k].src = $('[data-screen="' + k + '"]', proto).getAttribute("src"); });
     var to = function (k, move) {
       cur = k; var s = S[k];
-      img.src = s.src; img.alt = s.alt; h.textContent = s.h; p.textContent = s.p; back.disabled = !trail.length;
+      img.src = s.src; img.alt = s.alt; h.textContent = s.h; if (p) p.textContent = s.p; if (back) back.disabled = !trail.length;
       $$(".hot", phone).forEach(function (b) { b.remove(); });
       s.hot.forEach(function (a, i) {
         var b = document.createElement("button"); b.type = "button"; b.className = "hot"; b.setAttribute("aria-label", a[0]);
@@ -90,10 +113,10 @@
         if (move && !i) b.focus({ preventScroll: true });
       });
     };
-    back.addEventListener("click", function () { if (trail.length) to(trail.pop()); });
-    $(".restart", proto).addEventListener("click", function () { trail = []; to(Object.keys(S)[0]); });
+    if (back) back.addEventListener("click", function () { if (trail.length) to(trail.pop()); });
+    if (back) $(".restart", proto).addEventListener("click", function () { trail = []; to(Object.keys(S)[0]); });
     to(Object.keys(S)[0]);
-  }
+  });
 
   /* Try: fit the free plan */
   var plan = $("[data-demo=plan]");
@@ -144,13 +167,13 @@
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(draw); } }, { passive: true }); addEventListener("resize", draw); draw();
 
   /* Image viewer */
-  var links = $$("a[data-zoom]"), dlg = document.createElement("dialog"), at = 0;
+  var all = $$("a[data-zoom]"), links = all, dlg = document.createElement("dialog"), at = 0;
   if (!links.length || !dlg.showModal) return;
   dlg.className = "lightbox"; dlg.setAttribute("aria-label", "Image viewer");
   dlg.innerHTML = '<img alt=""><button type="button" class="lb-close" aria-label="Close">✕</button><button type="button" class="lb-prev" aria-label="Previous image">←</button><button type="button" class="lb-next" aria-label="Next image">→</button><p class="lb-count" aria-live="polite"></p>';
   document.body.appendChild(dlg);
   var show = function (i) { at = (i + links.length) % links.length; var im = $("img", links[at]), b = $("img", dlg); b.src = links[at].href; b.alt = im.alt; $(".lb-count", dlg).textContent = at + 1 + " of " + links.length + "  " + im.alt; };
-  links.forEach(function (a, i) { a.addEventListener("click", function (e) { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); show(i); dlg.showModal(); }); });
+  all.forEach(function (a) { a.addEventListener("click", function (e) { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); links = all.filter(function (x) { return x.getClientRects().length; }); show(links.indexOf(a)); dlg.showModal(); }); });
   $(".lb-prev", dlg).onclick = function () { show(at - 1); }; $(".lb-next", dlg).onclick = function () { show(at + 1); };
   dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.matches("img, .lb-close")) dlg.close(); });
   dlg.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") show(at - 1); if (e.key === "ArrowRight") show(at + 1); });
