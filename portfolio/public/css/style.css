@@ -4,7 +4,7 @@
   --r: 14px; --space: 56px;
   --font: "Host Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-.t-signals { --c: #012331; --on: #fff; } .t-projects { --c: #cbbffb; } .t-teams { --c: #ffd19a; } .t-udemy { --c: #6ccb74; } .t-redbooth { --c: #a5e4ea; }
+.t-thumbtack { --c: #ffdf6b; } .t-signals { --c: #012331; --on: #fff; } .t-projects { --c: #cbbffb; } .t-teams { --c: #ffd19a; } .t-udemy { --c: #6ccb74; } .t-redbooth { --c: #a5e4ea; }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--ground); color: var(--text); font: 400 1.0625rem/1.55 var(--font); -webkit-font-smoothing: antialiased; }
@@ -34,6 +34,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .org { font-weight: 500; font-size: .9375rem; }
 .card img { width: 100%; margin-top: auto; height: auto; max-height: 260px; object-fit: contain; object-position: 50% 100%; transition: transform .4s ease; }
 .card:hover img { transform: translateY(-6px); }
+.key { font-weight: 500; font-size: .9375rem; }
+.gate form { margin-top: 32px; max-width: 520px; } .gate label { display: block; font-weight: 500; color: var(--ink); margin-bottom: 8px; } .gate form div { display: grid; gap: 10px; } .gate input { width: 100%; min-height: 52px; padding: 10px 16px; font: inherit; color: var(--ink); background: #fff; border: 1px solid #6d7f7b; border-radius: 10px; } .gate button { border: 0; min-height: 52px; justify-content: center; } .gate .error { margin: 0 0 10px; font-size: 1.0625rem; color: #a3231a; }
 .soon { margin-top: 20px; color: var(--muted); }
 
 /* Case study */
@@ -47,6 +49,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .case figure > a { cursor: zoom-in; } figcaption { font-size: .9375rem; color: var(--muted); margin-top: 8px; }
 .phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .case .phones figure > a { background: none; border-radius: 0; }
 .wordlist { font-size: 1.75rem; line-height: 1.25; letter-spacing: -.02em; color: var(--ink); text-wrap: pretty; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; } .pair img { width: 100%; border-radius: 8px; }
 .seg { display: flex; padding: 4px; border-radius: 12px; background: #dbe4e0; margin-bottom: 14px; } .seg button { flex: 1; min-height: 44px; padding: 6px 22px; border: 0; border-radius: 9px; background: none; font-weight: 500; color: var(--ink); } .seg [aria-pressed="true"] { background: var(--ink); color: #fff; }
 .stage { display: grid; gap: 14px; align-items: start; } .js .stage > * { grid-area: 1 / 1; min-width: 0; transition: opacity .25s, visibility .25s; } .js .stage > .off { opacity: 0; visibility: hidden; }
 .full { margin-top: var(--space); border-block: 1px solid var(--line); }
@@ -72,7 +75,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   :root { --space: 104px; --r: 18px; } .wrap { padding-inline: 32px; } h1 { font-size: 4.25rem; }
   .hero { padding: 72px 0 60px; } .hero p { font-size: 1.375rem; margin-top: 28px; }
   .work { grid-template-columns: 1fr 1fr; gap: 16px; } .card { padding: 32px; } .card h2 { font-size: 2.25rem; } .card img { max-height: 300px; }
-  .work > li:first-child { grid-column: 1 / -1; } .work > li:first-child .card { flex-direction: row; align-items: center; min-height: 440px; } .work > li:first-child .txt { flex: 0 0 34%; align-self: flex-start; } .work > li:first-child img { flex: 1; min-width: 0; max-height: 380px; margin: 0; }
+  .work > li:is(:first-child, :last-child) { grid-column: 1 / -1; } .work > li:is(:first-child, :last-child) .card { flex-direction: row; align-items: center; min-height: 440px; } .work > li:is(:first-child, :last-child) .txt { flex: 0 0 34%; align-self: flex-start; } .work > li:is(:first-child, :last-child) img { flex: 1; min-width: 0; max-height: 380px; margin: 0; }
+  .gate form div { grid-template-columns: 1fr auto; }
+  .work > li:first-child .card.locked { min-height: 0; align-items: flex-end; justify-content: space-between; } .work > li:first-child .locked .txt { flex: 1; }
   .top { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; padding: 48px; min-height: 480px; } .top .lead { font-size: 1.375rem; }
   .gist { grid-template-columns: 1fr 1fr; gap: 24px 48px; padding-top: 48px; } .gist div p { font-size: 1.625rem; } .line { grid-column: 1 / -1; }
   .scene { grid-template-columns: 5fr 11fr; gap: 48px; } .scene h2 { font-size: 2.125rem; } .phones { gap: 20px; } .wordlist { font-size: 2.75rem; } .seg { display: inline-flex; }

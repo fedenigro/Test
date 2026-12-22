@@ -10,6 +10,12 @@ The live site at https://fedenigro.com is the `portfolio/` folder of this repo.
   `CLOUDFLARE_API_TOKEN=proxy-injected`. Do not use `wrangler deploy`: its asset
   upload step fails behind the proxy.
 
+- `portfolio/private/` — password-protected case studies (`/thumbtack-homepage`). **This GitHub repo is public:
+  never commit or push these files, or describe their contents in commits.** The folder is git-ignored; the durable copy is in Cloudflare.
+  In a new session run `CLOUDFLARE_API_TOKEN=proxy-injected python3 portfolio/deploy.py --pull-private` before editing them.
+  `deploy.py` keeps the stored files and the current password; add `PRIVATE_PASSWORD=...` to change the password.
+  The preview artifact includes these pages without the password, so it must stay private to the owner.
+
 ## Change workflow (the owner is not technical — keep explanations plain)
 
 1. The owner asks for a change. Make it on a new branch, matching the existing page markup and CSS.

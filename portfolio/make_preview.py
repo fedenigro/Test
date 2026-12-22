@@ -14,7 +14,12 @@ SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public")
 out = sys.argv[1]
 shutil.rmtree(out, ignore_errors=True)
 shutil.copytree(SRC, out)
+# The preview is private to the owner, so it includes the password-protected pages.
+private = os.path.join(os.path.dirname(SRC), "private")
+if os.path.isdir(private):
+    shutil.copytree(private, out, dirs_exist_ok=True)
 os.remove(os.path.join(out, "404.html"))
+os.remove(os.path.join(out, "locked.html"))
 pages = [f[:-5] for f in os.listdir(out) if f.endswith(".html") and f != "index.html"]
 for f in ["index.html"] + [p + ".html" for p in pages]:
     path = os.path.join(out, f)
